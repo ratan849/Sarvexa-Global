@@ -1,0 +1,2710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarvexa Global Courier & Cargo | Udaipur & Pan-India Logistics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            sarvexaBlue: {
+              50: '#eef6fc',
+              100: '#d7eaf8',
+              600: '#11548e',
+              700: '#0b3866',
+              800: '#082a4a',
+              900: '#051c33',
+            },
+            sarvexaOrange: {
+              50: '#fff5ee',
+              100: '#ffe6d5',
+              500: '#f37021',
+              600: '#e05a10',
+              700: '#b9440a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    .nav-link-active {
+      color: #f37021 !important;
+      border-bottom: 2px solid #f37021;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .page-animate {
+      animation: fadeIn 0.25s ease-out;
+    }
+    /* Stay Informed Tilted Pastel Peach-Pink Cards */
+    .journey-card {
+      background: linear-gradient(155deg, #ffe9ef 0%, #ffece2 55%, #ffd9c7 100%);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .journey-card:hover {
+      transform: rotate(0deg) translateY(-4px) !important;
+      box-shadow: 0 14px 28px -8px rgba(11, 56, 102, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+  <!-- Top Contact & SmartAlix Franchise Bar -->
+  <div class="bg-sarvexaBlue-900 text-white text-xs sm:text-sm py-2 px-4 border-b border-sarvexaBlue-700">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="tel:+918290514063" class="hover:text-sarvexaOrange-500 transition flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-phone text-sarvexaOrange-500"></i>
+          <span id="topbar-phone">+91 8290514063</span>
+        </a>
+        <a href="mailto:sarvexaglobal26@gmail.com" class="hover:text-sarvexaOrange-500 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-envelope text-sarvexaOrange-500"></i>
+          <span id="topbar-email">sarvexaglobal26@gmail.com</span>
+        </a>
+        <span class="hidden lg:inline-flex items-center gap-1.5 text-slate-300">
+          <i class="fa-solid fa-location-dot text-sarvexaOrange-500"></i>
+          <span>Aklingpura, MDR 11, Udaipur (313001)</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-semibold px-3 py-1 rounded-full text-xs transition shadow-sm">
+          <i class="fa-solid fa-certificate"></i>
+          <span>Authorized SmartAlix Franchise</span>
+          <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+        </a>
+
+        <button onclick="openAdminModal()" id="global-admin-btn"
+                class="inline-flex items-center gap-1.5 bg-sarvexaBlue-700 hover:bg-sarvexaBlue-600 text-white px-3 py-1 rounded-full text-xs font-medium border border-sarvexaBlue-600 transition">
+          <i class="fa-solid fa-lock text-sarvexaOrange-500" id="admin-lock-icon"></i>
+          <span id="admin-btn-label">Admin Lock</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Mode Banner (Visible only when unlocked with 18012024) -->
+  <div id="admin-active-banner" class="hidden bg-amber-400 text-slate-950 px-4 py-2 text-xs sm:text-sm font-semibold shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-unlock-keyhole"></i>
+        <span>ADMIN MODE UNLOCKED (Password: 18012024) — Edit text, change background/logo, manage services, edit rates, add reviews &amp; manage helpdesk tickets.</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="openCustomizerDrawer()" class="bg-slate-900 text-white px-3 py-1 rounded-lg hover:bg-slate-800 transition text-xs">
+          <i class="fa-solid fa-sliders mr-1"></i> Customize Site &amp; Images
+        </button>
+        <button onclick="lockAdminMode()" class="bg-red-700 text-white px-3 py-1 rounded-lg hover:bg-red-800 transition text-xs">
+          <i class="fa-solid fa-lock mr-1"></i> Lock Admin
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-40 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo (Exact Reference Logo Preserved) -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group focus:outline-none">
+          <div id="header-logo-wrapper" class="h-16 w-auto flex items-center justify-center rounded-xl overflow-hidden bg-white p-0.5">
+            <!-- Exact Sarvexa Reference SVG Logo -->
+            <svg id="default-sarvexa-logo" class="h-16 w-auto" viewBox="0 0 380 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sarvexa Global Courier & Cargo Logo">
+              <defs>
+                <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0E4D87"/>
+                  <stop offset="100%" stop-color="#072B4E"/>
+                </linearGradient>
+                <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F78222"/>
+                  <stop offset="100%" stop-color="#E54D14"/>
+                </linearGradient>
+              </defs>
+              <!-- Outer Shield Left Outline -->
+              <path d="M135 38 L88 56 L88 122 C88 127 94 127 95 121 L97 67 L137 46 C141 43 139 37 135 38 Z" fill="url(#blueGrad)"/>
+              <!-- Left Blue Globe Hemisphere -->
+              <path d="M190 26 C130 26 88 73 88 128 C88 182 128 228 190 252 L190 233 C172 225 157 212 146 196 L190 196 L190 183 L138 183 C131 171 127 157 125 143 L110 143 C112 162 119 180 130 195 C144 214 165 229 190 239 Z M190 26 L190 83 L151 83 C160 62 174 44 190 36 Z M137 83 L113 83 C124 60 144 42 168 33 C154 45 143 63 137 83 Z M133 96 C131 104 130 112 129 120 L111 120 C112 111 114 103 117 96 Z" fill="url(#blueGrad)"/>
+              <!-- Right Orange Globe Hemisphere -->
+              <path d="M190 26 C250 26 292 73 292 128 C292 182 252 228 190 252 L190 233 C208 225 223 212 234 196 L190 196 L190 183 L242 183 C249 171 253 157 255 143 L275 143 C273 162 264 180 252 195 C238 214 216 229 190 239 Z M190 26 L190 83 L229 83 C220 62 206 44 190 36 Z M243 83 L267 83 C256 60 236 42 212 33 C226 45 237 63 243 83 Z M247 96 C249 104 250 112 251 120 L273 120 C272 111 269 103 265 96 Z" fill="url(#orangeGrad)"/>
+              <!-- Upward Swoosh Arrow -->
+              <path d="M90 133 C52 172 62 218 122 214 C178 210 245 162 293 96 L310 107 L309 62 L265 69 L280 81 C234 142 172 187 122 190 C78 192 72 162 94 136 Z" fill="url(#blueGrad)"/>
+              <path d="M250 56 C268 52 283 56 291 65 L283 71 C276 63 265 59 250 59 Z" fill="url(#blueGrad)"/>
+              <!-- Speed Lines Left of Truck -->
+              <polygon points="72,126 114,124 114,129" fill="#082B4E"/>
+              <polygon points="84,138 114,136 114,141" fill="#082B4E"/>
+              <polygon points="68,150 114,148 114,153" fill="#082B4E"/>
+              <!-- Delivery Truck Cargo Box -->
+              <polygon points="116,104 205,89 205,156 116,156" fill="url(#blueGrad)"/>
+              <polygon points="205,89 246,96 246,115 205,115" fill="url(#orangeGrad)"/>
+              <!-- Letter S on Cargo Box -->
+              <text x="184" y="116" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="22">S</text>
+              <!-- Orange Stripe & Chassis -->
+              <rect x="116" y="156" width="94" height="7" fill="url(#orangeGrad)"/>
+              <rect x="122" y="163" width="88" height="4" fill="#082B4E"/>
+              <!-- Truck Cabin -->
+              <path d="M212 108 L254 108 C263 108 269 113 273 122 L283 141 C285 146 286 151 286 157 L286 165 L212 165 Z" fill="url(#blueGrad)"/>
+              <!-- Cabin Windshield & Side Window -->
+              <polygon points="244,114 264,114 273,134 244,134" fill="url(#orangeGrad)"/>
+              <polygon points="222,114 239,114 239,134 222,134" fill="#1868B0"/>
+              <!-- Truck Grille, Headlights & Orange Bumper -->
+              <rect x="266" y="143" width="16" height="3" rx="1" fill="#D5E3F0"/>
+              <rect x="266" y="149" width="16" height="3" rx="1" fill="#D5E3F0"/>
+              <polygon points="256,142 263,144 263,150 256,149" fill="#FFFFFF"/>
+              <path d="M242 158 L288 158 L288 166 C288 169 285 171 281 171 L242 171 Z" fill="url(#orangeGrad)"/>
+              <!-- Wheels -->
+              <circle cx="144" cy="168" r="14" fill="#FFFFFF"/>
+              <circle cx="144" cy="168" r="11" fill="#082B4E"/>
+              <circle cx="144" cy="168" r="5" fill="#FFFFFF"/>
+              <circle cx="226" cy="168" r="14" fill="#FFFFFF"/>
+              <circle cx="226" cy="168" r="11" fill="#082B4E"/>
+              <circle cx="226" cy="168" r="5" fill="#FFFFFF"/>
+              <ellipse cx="268" cy="173" rx="11" ry="6" fill="#082B4E"/>
+              <!-- Brand Wordmark -->
+              <text x="190" y="294" text-anchor="middle" fill="#082B4E" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="47" letter-spacing="2">SARVEXA</text>
+              <text x="190" y="322" text-anchor="middle" fill="#0C457A" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="18.5" letter-spacing="1.2">GLOBAL COURIER &amp; CARGO</text>
+            </svg>
+            <img id="custom-uploaded-logo" src="" alt="Sarvexa Global Courier & Cargo" class="hidden h-16 w-auto object-contain" />
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center space-x-1" id="desktop-nav">
+          <button onclick="navigateTo('home')" data-page="home" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition">Home</button>
+          <button onclick="navigateTo('services')" data-page="services" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition flex items-center gap-1">
+            Services <i class="fa-solid fa-lock text-[10px] text-slate-400 service-lock-badge"></i>
+          </button>
+          <button onclick="navigateTo('whoweare')" data-page="whoweare" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition flex items-center gap-1">
+            Who We Are <i class="fa-solid fa-lock text-[10px] text-slate-400 whoweare-lock-badge"></i>
+          </button>
+          <button onclick="navigateTo('book')" data-page="book" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition">Book Shipment</button>
+          <button onclick="navigateTo('reviews')" data-page="reviews" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition flex items-center gap-1">
+            Reviews <i class="fa-solid fa-lock text-[10px] text-slate-400 review-lock-badge"></i>
+          </button>
+          <button onclick="navigateTo('calculator')" data-page="calculator" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition flex items-center gap-1">
+            Rate Calculator <i class="fa-solid fa-lock text-[10px] text-slate-400 rate-lock-badge"></i>
+          </button>
+          <button onclick="navigateTo('helpdesk')" data-page="helpdesk" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition flex items-center gap-1">
+            <i class="fa-solid fa-headset text-sarvexaOrange-500"></i> Helpdesk
+          </button>
+          <button onclick="navigateTo('about')" data-page="about" class="nav-btn px-2.5 py-2 text-xs font-bold text-slate-700 hover:text-sarvexaOrange-500 transition">About</button>
+        </nav>
+
+        <!-- Right CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-2">
+          <button onclick="navigateTo('book')" class="hidden sm:inline-flex items-center gap-2 bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm transition">
+            <i class="fa-solid fa-box-open"></i>
+            <span>Book Now</span>
+          </button>
+
+          <button onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars text-xl" id="mobile-menu-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <button onclick="navigateTo('home'); toggleMobileMenu()" data-page="home" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50">Home</button>
+      <button onclick="navigateTo('services'); toggleMobileMenu()" data-page="services" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
+        <span>Services</span> <span class="text-xs text-slate-400"><i class="fa-solid fa-lock"></i> Lock</span>
+      </button>
+      <button onclick="navigateTo('whoweare'); toggleMobileMenu()" data-page="whoweare" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
+        <span>Who We Are</span> <span class="text-xs text-slate-400"><i class="fa-solid fa-lock"></i> Lock</span>
+      </button>
+      <button onclick="navigateTo('book'); toggleMobileMenu()" data-page="book" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50">Book Your Shipment</button>
+      <button onclick="navigateTo('reviews'); toggleMobileMenu()" data-page="reviews" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
+        <span>Reviews (Indian Customers)</span> <span class="text-xs text-slate-400"><i class="fa-solid fa-lock"></i> Lock</span>
+      </button>
+      <button onclick="navigateTo('calculator'); toggleMobileMenu()" data-page="calculator" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
+        <span>Rate Calculator</span> <span class="text-xs text-slate-400"><i class="fa-solid fa-lock"></i> Lock</span>
+      </button>
+      <button onclick="navigateTo('helpdesk'); toggleMobileMenu()" data-page="helpdesk" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-sarvexaBlue-800 bg-sarvexaBlue-50 hover:bg-sarvexaBlue-100 flex items-center justify-between">
+        <span><i class="fa-solid fa-headset text-sarvexaOrange-500 mr-1.5"></i> 24x7 Helpdesk &amp; Tracking</span> <span class="text-xs text-sarvexaOrange-600 font-bold">Support</span>
+      </button>
+      <button onclick="navigateTo('about'); toggleMobileMenu()" data-page="about" class="mobile-nav-btn w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50">About &amp; Location</button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT VIEWS -->
+  <main class="flex-grow">
+
+    <!-- ==================== 1. HOME PAGE ==================== -->
+    <section id="page-home" class="page-view page-animate">
+      <!-- Hero Section with Customisable Background Image -->
+      <div id="hero-bg-container" class="relative bg-sarvexaBlue-900 text-white overflow-hidden bg-cover bg-center"
+           style="background-image: linear-gradient(105deg, rgba(5, 28, 51, 0.93) 0%, rgba(11, 56, 102, 0.86) 55%, rgba(243, 112, 33, 0.35) 100%), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80');">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 border border-white/20 backdrop-blur-sm px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium text-orange-200">
+                <i class="fa-solid fa-shield-halved text-sarvexaOrange-500"></i>
+                <span id="site-hero-badge">Authorized Franchise of SmartAlix Retail Solution Pvt. Ltd. • Udaipur Hub</span>
+              </div>
+
+              <h1 id="site-hero-title" class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                Fast, Secure &amp; Reliable <span class="text-sarvexaOrange-500">Global Courier &amp; Cargo</span> Solutions
+              </h1>
+
+              <p id="site-hero-subtitle" class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+                From urgent documents in Udaipur to heavy commercial cargo across India and 220+ international destinations—Sarvexa Global delivers on time, every time with doorstep pickup and real-time support.
+              </p>
+
+              <div class="flex flex-wrap gap-3 pt-2">
+                <button onclick="navigateTo('book')" class="bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2 text-sm sm:text-base">
+                  <i class="fa-solid fa-truck-fast"></i>
+                  <span>Book Your Shipment</span>
+                </button>
+                <button onclick="navigateTo('calculator')" class="bg-white text-sarvexaBlue-800 hover:bg-slate-100 font-bold px-6 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2 text-sm sm:text-base">
+                  <i class="fa-solid fa-calculator text-sarvexaOrange-500"></i>
+                  <span>Rate Calculator</span>
+                </button>
+                <button onclick="navigateTo('helpdesk')" class="bg-sarvexaBlue-800/85 hover:bg-sarvexaBlue-700 border border-white/25 text-white font-semibold px-5 py-3.5 rounded-xl transition flex items-center gap-2 text-sm sm:text-base">
+                  <i class="fa-solid fa-headset text-sarvexaOrange-500"></i>
+                  <span>Track / Helpdesk</span>
+                </button>
+              </div>
+
+              <!-- Key Metrics -->
+              <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
+                <div>
+                  <div class="text-2xl sm:text-3xl font-extrabold text-sarvexaOrange-500">19,000+</div>
+                  <div class="text-xs text-slate-300">Indian Pincodes Covered</div>
+                </div>
+                <div>
+                  <div class="text-2xl sm:text-3xl font-extrabold text-white">220+</div>
+                  <div class="text-xs text-slate-300">Countries Worldwide</div>
+                </div>
+                <div>
+                  <div class="text-2xl sm:text-3xl font-extrabold text-sarvexaOrange-500">Same Day</div>
+                  <div class="text-xs text-slate-300">Udaipur Doorstep Pickup</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Quick Action & SmartAlix Franchise Card -->
+            <div class="lg:col-span-5">
+              <div class="glass-card text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border border-white/40 space-y-5">
+                <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-sarvexaOrange-600">Instant Dispatch Desk</span>
+                    <h2 class="text-xl font-bold text-sarvexaBlue-800">Quick Pickup &amp; Quote</h2>
+                  </div>
+                  <div class="w-11 h-11 rounded-xl bg-sarvexaBlue-50 text-sarvexaBlue-700 flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-headset"></i>
+                  </div>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+                    <i class="fa-solid fa-location-dot text-sarvexaOrange-500 mt-1"></i>
+                    <div>
+                      <div class="font-semibold text-sarvexaBlue-800">Udaipur Branch Office</div>
+                      <div id="home-card-address" class="text-slate-600 text-xs leading-relaxed">
+                        Near Hotal the Royal Palace, Opposite of Kalptaru College of Narsing, Road No. MDR 11, Aklingpura, Udaipur, 313001
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <a href="tel:+918290514063" class="flex items-center gap-2.5 p-3 rounded-xl bg-sarvexaBlue-50 hover:bg-sarvexaBlue-100 transition border border-sarvexaBlue-100">
+                      <i class="fa-solid fa-phone-volume text-sarvexaBlue-700"></i>
+                      <div>
+                        <div class="text-[11px] text-slate-500">Call Direct</div>
+                        <div class="font-bold text-sarvexaBlue-800 text-xs">8290514063</div>
+                      </div>
+                    </a>
+                    <a href="https://wa.me/918290514063?text=Hello%20Sarvexa%20Global%20Courier%20%26%20Cargo,%20I%20want%20to%20book%20a%20shipment." target="_blank" rel="noopener noreferrer"
+                       class="flex items-center gap-2.5 p-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 transition border border-emerald-200">
+                      <i class="fa-brands fa-whatsapp text-emerald-600 text-lg"></i>
+                      <div>
+                        <div class="text-[11px] text-slate-500">WhatsApp Booking</div>
+                        <div class="font-bold text-emerald-800 text-xs">Chat Now</div>
+                      </div>
+                    </a>
+                  </div>
+
+                  <!-- Official Franchise Highlight Box -->
+                  <div class="p-4 rounded-xl bg-gradient-to-r from-sarvexaBlue-800 to-sarvexaBlue-700 text-white">
+                    <div class="flex items-center justify-between gap-2">
+                      <div>
+                        <div class="text-[11px] uppercase tracking-wider text-orange-300 font-semibold">Official Franchise Partner</div>
+                        <div class="font-bold text-sm mt-0.5">SmartAlix Retail Solution Pvt. Ltd.</div>
+                        <p id="site-franchise-note" class="text-xs text-slate-200 mt-1">Multi-courier aggregator, logistics &amp; digital B2B services powered by SmartAlix.</p>
+                      </div>
+                      <a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer"
+                         class="shrink-0 bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white text-xs font-bold px-3 py-2 rounded-lg transition">
+                        Visit Site
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Highlights Strip -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-sarvexaBlue-50 text-sarvexaBlue-700 flex items-center justify-center shrink-0 text-xl">
+              <i class="fa-solid fa-plane-departure"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sarvexaBlue-800 text-sm">Express Air &amp; Global</h3>
+              <p class="text-xs text-slate-500 mt-1">Priority air parcels across India &amp; worldwide customs clearance.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-sarvexaOrange-50 text-sarvexaOrange-600 flex items-center justify-center shrink-0 text-xl">
+              <i class="fa-solid fa-truck-ramp-box"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sarvexaBlue-800 text-sm">Heavy Surface Cargo</h3>
+              <p class="text-xs text-slate-500 mt-1">Cost-effective B2B &amp; commercial freight for bulk shipments.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-sarvexaBlue-50 text-sarvexaBlue-700 flex items-center justify-center shrink-0 text-xl">
+              <i class="fa-solid fa-house-chimney-user"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sarvexaBlue-800 text-sm">Free Doorstep Pickup</h3>
+              <p class="text-xs text-slate-500 mt-1">Fast pickup from Aklingpura, MDR 11 &amp; all Udaipur locations.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 shadow-md border border-slate-100 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-sarvexaOrange-50 text-sarvexaOrange-600 flex items-center justify-center shrink-0 text-xl">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sarvexaBlue-800 text-sm">SmartAlix Franchise</h3>
+              <p class="text-xs text-slate-500 mt-1">Backed by SmartAlix multi-carrier network &amp; digital services.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN HOME SECTIONS -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16">
+
+        <!-- ==================== NEW SECTION A: 4 STATS BAR (IMAGE 1) ==================== -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-[#f3f6fb] hover:bg-white border border-slate-200/80 rounded-3xl p-7 text-center shadow-sm hover:shadow-md transition">
+            <div class="text-4xl sm:text-5xl font-extrabold text-[#0B3866] tracking-tight">
+              <span id="stat-1-val">96</span><sup class="text-2xl sm:text-3xl font-extrabold text-[#F37021] ml-0.5">%</sup>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-widest text-slate-600 mt-2.5">CUSTOMER SATISFACTION</div>
+          </div>
+
+          <div class="bg-[#f3f6fb] hover:bg-white border border-slate-200/80 rounded-3xl p-7 text-center shadow-sm hover:shadow-md transition">
+            <div class="text-4xl sm:text-5xl font-extrabold text-[#0B3866] tracking-tight">
+              <span id="stat-2-val">98</span><sup class="text-2xl sm:text-3xl font-extrabold text-[#F37021] ml-0.5">%</sup>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-widest text-slate-600 mt-2.5">ON-TIME DELIVERY RATE</div>
+          </div>
+
+          <div class="bg-[#f3f6fb] hover:bg-white border border-slate-200/80 rounded-3xl p-7 text-center shadow-sm hover:shadow-md transition">
+            <div class="text-4xl sm:text-5xl font-extrabold text-[#0B3866] tracking-tight">
+              <span id="stat-3-val">19</span><span class="text-3xl sm:text-4xl font-extrabold">K</span><sup class="text-2xl sm:text-3xl font-extrabold text-[#F37021] ml-0.5">+</sup>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-widest text-slate-600 mt-2.5">PIN CODES COVERED</div>
+          </div>
+
+          <div class="bg-[#f3f6fb] hover:bg-white border border-slate-200/80 rounded-3xl p-7 text-center shadow-sm hover:shadow-md transition">
+            <div class="text-4xl sm:text-5xl font-extrabold text-[#0B3866] tracking-tight">
+              <span id="stat-4-val">500</span><sup class="text-2xl sm:text-3xl font-extrabold text-[#F37021] ml-0.5">+</sup>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-widest text-slate-600 mt-2.5">ENTERPRISE PARTNERS</div>
+          </div>
+        </div>
+
+        <!-- ==================== CARRIER PARTNERS SECTION (FULL AUTHENTIC BRAND COLORS) ==================== -->
+        <div id="carrier-partners-box" class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-10 text-center">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-sarvexaBlue-700">CARRIER PARTNERS</span>
+          <h2 id="site-partners-title" class="text-2xl sm:text-4xl font-extrabold text-sarvexaBlue-900 mt-2">
+            Ship with India's Most Trusted Couriers
+          </h2>
+          <p id="site-partners-subtitle" class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl mx-auto">
+            Single dashboard access to premier delivery networks across 19,000+ PIN codes.
+          </p>
+
+          <!-- 9 Authentic Real-Color Carrier Badges -->
+          <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 items-center justify-items-center">
+            <!-- 1. DHL (Yellow #FFCC00 & Red #D40511) -->
+            <div class="w-full h-16 rounded-xl bg-[#FFCC00] flex items-center justify-center px-4 shadow-sm hover:scale-105 transition select-none border border-yellow-400" title="DHL Express">
+              <div class="flex items-center gap-1">
+                <div class="flex flex-col gap-0.5">
+                  <span class="block w-3 h-0.5 bg-[#D40511]"></span>
+                  <span class="block w-3 h-0.5 bg-[#D40511]"></span>
+                  <span class="block w-3 h-0.5 bg-[#D40511]"></span>
+                </div>
+                <span class="font-black italic text-2xl tracking-tighter text-[#D40511]">DHL</span>
+                <div class="flex flex-col gap-0.5">
+                  <span class="block w-3 h-0.5 bg-[#D40511]"></span>
+                  <span class="block w-3 h-0.5 bg-[#D40511]"></span>
+                  <span class="block w-3 h-0.5 bg-[#D40511]"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. DTDC (Deep Navy #0B2D71 & Crimson Red #E31E24) -->
+            <div class="w-full h-16 rounded-xl bg-white border-2 border-[#0B2D71] flex items-center justify-center px-4 shadow-sm hover:scale-105 transition select-none" title="DTDC Express">
+              <div class="flex items-center gap-1.5">
+                <span class="w-3 h-3 rotate-45 bg-[#E31E24] inline-block"></span>
+                <span class="font-black italic text-2xl tracking-wide text-[#0B2D71]">DT<span class="text-[#E31E24]">DC</span></span>
+              </div>
+            </div>
+
+            <!-- 3. DELHIVERY (Charcoal Black #1A1A1A, White & Red #E31E24 Accent) -->
+            <div class="w-full h-16 rounded-xl bg-[#1A1A1A] flex items-center justify-center px-4 shadow-sm hover:scale-105 transition select-none" title="Delhivery">
+              <span class="font-extrabold text-base sm:text-lg tracking-widest text-white flex items-center">
+                DELHIV<span class="text-[#E31E24] font-black">E</span>RY
+              </span>
+            </div>
+
+            <!-- 4. Ecom Express (Vibrant Blue #0054A6 & Red/Orange #E31E24) -->
+            <div class="w-full h-16 rounded-xl bg-white border border-slate-200 flex items-center justify-center px-3 shadow-sm hover:scale-105 transition select-none" title="Ecom Express">
+              <div class="flex items-center gap-1.5">
+                <span class="w-6 h-6 rounded-full bg-[#0054A6] text-white flex items-center justify-center text-xs shrink-0">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </span>
+                <span class="font-extrabold text-base sm:text-lg tracking-tight text-[#0054A6]">Ecom<span class="text-[#E31E24]">Express</span></span>
+              </div>
+            </div>
+
+            <!-- 5. Shadowfax (Vibrant Orange-Red #FF5A00 & White) -->
+            <div class="w-full h-16 rounded-xl bg-[#FF5A00] flex items-center justify-center px-4 shadow-sm hover:scale-105 transition select-none" title="Shadowfax">
+              <div class="flex items-center gap-2 text-white">
+                <i class="fa-solid fa-paper-plane text-lg"></i>
+                <div class="text-left leading-none">
+                  <div class="font-extrabold text-base tracking-tight">shadowfax</div>
+                  <div class="text-[9px] font-medium opacity-90 text-right">We Deliver</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. Ekart (Flipkart Royal Blue #2874F0 & Yellow #FFE500) -->
+            <div class="w-full h-16 rounded-xl bg-[#2874F0] flex items-center justify-center px-4 shadow-sm hover:scale-105 transition select-none" title="Ekart Logistics">
+              <div class="flex items-center gap-1">
+                <span class="font-black italic text-2xl tracking-tight text-white">e<span class="text-[#FFE500]">kart</span></span>
+                <i class="fa-solid fa-bolt text-[#FFE500] text-sm"></i>
+              </div>
+            </div>
+
+            <!-- 7. XPRESSBEES (Amber Yellow #FDB813 & Deep Navy #002B5C) -->
+            <div class="w-full h-16 rounded-xl bg-[#FDB813] flex items-center justify-center px-3 shadow-sm hover:scale-105 transition select-none" title="Xpressbees">
+              <div class="flex items-center gap-1 text-[#002B5C]">
+                <i class="fa-solid fa-angles-right text-sm font-black"></i>
+                <span class="font-black italic text-sm sm:text-base tracking-tight">XPRESSBEES</span>
+              </div>
+            </div>
+
+            <!-- 8. BLUE DART (Royal Blue #003399 & Emerald Green #009933) -->
+            <div class="w-full h-16 rounded-xl bg-white border-2 border-[#003399] flex items-center justify-center px-3 shadow-sm hover:scale-105 transition select-none" title="Blue Dart">
+              <div class="flex items-center gap-1">
+                <span class="font-black italic text-base sm:text-lg tracking-tight text-[#003399]">BLUE DART</span>
+                <i class="fa-solid fa-angles-right text-[#009933] text-base"></i>
+              </div>
+            </div>
+
+            <!-- 9. FedEx (Deep Purple #4D148C & Bright Orange #FF6600) -->
+            <div class="w-full h-16 rounded-xl bg-white border border-slate-200 flex items-center justify-center px-4 shadow-sm hover:scale-105 transition select-none sm:col-span-3 lg:col-span-1" title="FedEx">
+              <span class="font-black text-2xl sm:text-3xl tracking-tighter">
+                <span class="text-[#4D148C]">Fed</span><span class="text-[#FF6600]">Ex</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== NEW SECTION B: CORE PLATFORM FEATURES 2x2 BENTO GRID (IMAGE 2) ==================== -->
+        <div class="space-y-8">
+          <div class="text-center max-w-3xl mx-auto">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-[#F37021]">CORE PLATFORM FEATURES</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-[#0B3866] mt-2 leading-tight">
+              Features Engineered for Faster, Smarter Shipping
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2">
+              Everything your business needs to fulfill domestic orders with reliability and speed.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Card 1: Blue-tinted (Pan-India Multi-Carrier Routing) -->
+            <div class="lg:col-span-7 rounded-3xl p-6 sm:p-8 border border-blue-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between"
+                 style="background: linear-gradient(135deg, #f8fbff 0%, #ebf3ff 100%);">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <div class="w-11 h-11 rounded-2xl bg-[#1d63ed] text-white flex items-center justify-center text-lg shadow-sm">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <span class="text-xs font-bold bg-blue-100 text-[#1d63ed] px-3.5 py-1.5 rounded-full">19,000+ PIN Codes</span>
+                </div>
+                <h3 class="text-xl font-extrabold text-[#0B3866]">Pan-India Multi-Carrier Routing</h3>
+                <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                  Smart courier recommendation engine automatically assigns your orders to the fastest, most cost-effective carrier across 10+ integrated national logistics networks.
+                </p>
+              </div>
+              <div class="mt-7 pt-4 border-t border-blue-200/60 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="text-slate-500 font-medium">Blue Dart &bull; Delhivery &bull; DTDC &bull; XpressBees</span>
+                <a href="#carrier-partners-box" class="font-bold text-[#0B3866] hover:text-[#F37021] transition inline-flex items-center gap-1">
+                  View Carriers <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Card 2: Purple-tinted (Live Tracking & Smart NDR) -->
+            <div class="lg:col-span-5 rounded-3xl p-6 sm:p-8 border border-purple-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between"
+                 style="background: linear-gradient(135deg, #fcfaff 0%, #f4ebff 100%);">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <div class="w-11 h-11 rounded-2xl bg-[#7e22ce] text-white flex items-center justify-center text-lg shadow-sm">
+                    <i class="fa-solid fa-tower-broadcast"></i>
+                  </div>
+                  <span class="text-xs font-bold bg-purple-100 text-[#7e22ce] px-3.5 py-1.5 rounded-full">&bull; -24% RTO Rate</span>
+                </div>
+                <h3 class="text-xl font-extrabold text-[#0B3866]">Live Tracking &amp; Smart NDR</h3>
+                <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                  Automated WhatsApp and SMS re-attempt verification workflows recover undelivered parcels and slash return costs in real time.
+                </p>
+              </div>
+              <div class="mt-7 pt-4 border-t border-purple-200/60 flex items-center justify-between text-xs">
+                <button onclick="navigateTo('helpdesk')" class="font-bold text-[#0B3866] hover:text-[#F37021] transition inline-flex items-center gap-1">
+                  Track Workflows <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 3: Amber/Yellow-tinted (Doorstep Pickup & Dispatch) -->
+            <div class="lg:col-span-5 rounded-3xl p-6 sm:p-8 border border-amber-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between"
+                 style="background: linear-gradient(135deg, #fffdf5 0%, #fef4d7 100%);">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <div class="w-11 h-11 rounded-2xl bg-[#f59e0b] text-slate-950 flex items-center justify-center text-lg font-black shadow-sm">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                  </div>
+                  <span class="text-xs font-bold bg-amber-100 text-amber-800 px-3.5 py-1.5 rounded-full">Free Pickup</span>
+                </div>
+                <h3 class="text-xl font-extrabold text-[#0B3866]">Doorstep Pickup &amp; Dispatch</h3>
+                <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                  Schedule effortless doorstep pickups from your home, store, or warehouse with zero convenience charges and automated label printing.
+                </p>
+              </div>
+              <div class="mt-7 pt-4 border-t border-amber-200/60 flex items-center justify-between text-xs">
+                <button onclick="navigateTo('book')" class="font-bold text-[#0B3866] hover:text-[#F37021] transition inline-flex items-center gap-1">
+                  COD Details <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 4: Mint/Green-tinted (Affordable Commercial Pricing) -->
+            <div class="lg:col-span-7 rounded-3xl p-6 sm:p-8 border border-emerald-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between"
+                 style="background: linear-gradient(135deg, #f6fdf9 0%, #e4f9ee 100%);">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <div class="w-11 h-11 rounded-2xl bg-[#059669] text-white flex items-center justify-center text-lg shadow-sm">
+                    <i class="fa-solid fa-shield-halved"></i>
+                  </div>
+                  <span class="text-xs font-bold bg-emerald-100 text-[#059669] px-3.5 py-1.5 rounded-full">From ₹19/500g</span>
+                </div>
+                <h3 class="text-xl font-extrabold text-[#0B3866]">Affordable Commercial Pricing</h3>
+                <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                  Zero setup fees, zero monthly commitments. Pre-negotiated corporate shipping rates with transparent weight reconciliation and full GST invoicing.
+                </p>
+              </div>
+              <div class="mt-7 pt-4 border-t border-emerald-200/60 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="text-slate-500 font-medium">Transparent Billing &bull; No Hidden Surcharges</span>
+                <button onclick="navigateTo('calculator')" class="font-bold text-[#0B3866] hover:text-[#F37021] transition inline-flex items-center gap-1">
+                  Compare Rates <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== NEW SECTION C: OUR CORE SERVICES 4 CARDS (IMAGE 3) ==================== -->
+        <div class="bg-[#f4f7fc] rounded-3xl border border-slate-200/80 p-6 sm:p-10 space-y-8">
+          <div class="text-center max-w-2xl mx-auto">
+            <span class="inline-flex items-center gap-2 bg-white border border-slate-200 shadow-xs text-xs font-extrabold uppercase tracking-widest text-[#0B3866] px-4 py-1.5 rounded-full">
+              <span class="w-2 h-2 rounded-full bg-[#F37021]"></span>
+              OUR CORE SERVICES
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-[#0B3866] mt-3 leading-tight">
+              Tailored Solutions for All Your Logistics Needs
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1: Freight Forwarding -->
+            <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between group">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-lg font-extrabold text-[#0B3866] leading-snug">Freight Forwarding</h3>
+                  <div class="w-10 h-10 rounded-xl bg-slate-100 text-[#0B3866] flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-plane-up text-[#F37021]"></i>
+                  </div>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
+                  Seamless global and domestic cargo solutions by air, road, and surface transport.
+                </p>
+              </div>
+              <div class="relative mt-5 rounded-2xl overflow-hidden h-40 bg-slate-200">
+                <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/0b3866/ffffff?text=Freight+Forwarding'"
+                     alt="Freight Forwarding" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <button onclick="bookPresetService('Heavy Commercial Cargo')" title="Book Freight Forwarding"
+                        class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-amber-400 hover:bg-[#F37021] text-slate-950 hover:text-white flex items-center justify-center shadow-md transition">
+                  <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 2: Pan-India Courier Booking -->
+            <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between group">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-lg font-extrabold text-[#0B3866] leading-snug">Pan-India Courier Booking</h3>
+                  <div class="w-10 h-10 rounded-xl bg-slate-100 text-[#0B3866] flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-warehouse text-[#0B3866]"></i>
+                  </div>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
+                  Compare and book India's top couriers tailored to your speed, rate, and delivery requirements.
+                </p>
+              </div>
+              <div class="relative mt-5 rounded-2xl overflow-hidden h-40 bg-slate-200">
+                <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/0b3866/ffffff?text=Pan-India+Courier'"
+                     alt="Pan-India Courier Booking" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <button onclick="bookPresetService('Express Air Courier')" title="Book Pan-India Courier"
+                        class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-amber-400 hover:bg-[#F37021] text-slate-950 hover:text-white flex items-center justify-center shadow-md transition">
+                  <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 3: Commercial B2B Cargo -->
+            <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between group">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-lg font-extrabold text-[#0B3866] leading-snug">Commercial B2B Cargo</h3>
+                  <div class="w-10 h-10 rounded-xl bg-slate-100 text-[#0B3866] flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-boxes-stacked text-[#F37021]"></i>
+                  </div>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
+                  End-to-end bulk cargo movement, GST compliance, and safe doorstep delivery.
+                </p>
+              </div>
+              <div class="relative mt-5 rounded-2xl overflow-hidden h-40 bg-slate-200">
+                <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/0b3866/ffffff?text=Commercial+B2B'"
+                     alt="Commercial B2B Cargo" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <button onclick="bookPresetService('Heavy Commercial Cargo')" title="Book Commercial B2B Cargo"
+                        class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-amber-400 hover:bg-[#F37021] text-slate-950 hover:text-white flex items-center justify-center shadow-md transition">
+                  <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 4: Express Courier & Local -->
+            <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm hover:shadow-lg transition flex flex-col justify-between group">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-lg font-extrabold text-[#0B3866] leading-snug">Express Courier &amp; Local</h3>
+                  <div class="w-10 h-10 rounded-xl bg-slate-100 text-[#0B3866] flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-truck-fast text-[#0B3866]"></i>
+                  </div>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
+                  Rapid intra-city same-day delivery designed for D2C brands and local retailers.
+                </p>
+              </div>
+              <div class="relative mt-5 rounded-2xl overflow-hidden h-40 bg-slate-200">
+                <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/0b3866/ffffff?text=Express+Local'"
+                     alt="Express Courier & Local" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <button onclick="bookPresetService('Same-Day Udaipur Local')" title="Book Express Courier & Local"
+                        class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-amber-400 hover:bg-[#F37021] text-slate-950 hover:text-white flex items-center justify-center shadow-md transition">
+                  <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== WHY CHOOSE US SECTION ==================== -->
+        <div class="bg-gradient-to-br from-sarvexaBlue-50 via-white to-sarvexaOrange-50 rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm">
+          <div class="max-w-3xl mx-auto text-center mb-10">
+            <span class="inline-block text-xs font-extrabold uppercase tracking-widest bg-sarvexaOrange-100 text-sarvexaOrange-700 px-3.5 py-1 rounded-full">
+              Why Choose Us
+            </span>
+            <h2 id="site-why-title" class="text-2xl sm:text-4xl font-extrabold text-sarvexaBlue-900 mt-3 leading-tight">
+              Pan-India Logistics Made Fast, Simple &amp; Reliable.
+            </h2>
+            <p id="site-why-subtitle" class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+              From doorstep pickups in metros to deliveries across 19,000+ PIN codes — we power your business with dependable multi-carrier shipping across India.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Feature 1: 19,000+ PIN Codes -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+              <div class="w-12 h-12 rounded-xl bg-sarvexaBlue-700 text-white flex items-center justify-center mb-4 text-xl shadow-sm">
+                <i class="fa-solid fa-map-pin"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-sarvexaBlue-900">19,000+ PIN Codes</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Nationwide doorstep coverage across metros, Tier 2, and remote rural zones.
+              </p>
+            </div>
+
+            <!-- Feature 2: Multi-Carrier Flexibility -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+              <div class="w-12 h-12 rounded-xl bg-sarvexaOrange-500 text-white flex items-center justify-center mb-4 text-xl shadow-sm">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-sarvexaBlue-900">Multi-Carrier Flexibility</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Automated AI dispatch across India's leading couriers for speed and cost.
+              </p>
+            </div>
+
+            <!-- Feature 3: Free Doorstep Pickups -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+              <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-4 text-xl shadow-sm">
+                <i class="fa-solid fa-truck-pickup"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-sarvexaBlue-900">Free Doorstep Pickups</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Scheduled pickups straight from your store, office, or home with zero convenience fees.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== NEW SECTION D: STAY INFORMED 5-STEP JOURNEY (IMAGE 4) ==================== -->
+        <div class="py-4 space-y-10">
+          <div class="text-center max-w-2xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight">Stay Informed</h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2">Everything you need to know about smarter shipping</p>
+          </div>
+
+          <div class="flex flex-col lg:flex-row items-center justify-center gap-4 lg:gap-2">
+            <!-- Step 1: Book Courier -->
+            <div class="journey-card w-full lg:w-56 p-6 rounded-3xl border border-rose-200/70 shadow-sm text-center lg:-rotate-2">
+              <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mx-auto mb-4 text-indigo-600 text-lg">
+                <i class="fa-solid fa-clipboard-list"></i>
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-base">Book Courier</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Compare carriers and book online as per your requirement.
+              </p>
+            </div>
+
+            <div class="text-indigo-400 text-xs py-1 lg:py-0"><i class="fa-solid fa-caret-right hidden lg:inline"></i><i class="fa-solid fa-caret-down lg:hidden"></i></div>
+
+            <!-- Step 2: Doorstep Pickup -->
+            <div class="journey-card w-full lg:w-56 p-6 rounded-3xl border border-rose-200/70 shadow-sm text-center lg:rotate-1">
+              <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mx-auto mb-4 text-amber-700 text-lg">
+                <i class="fa-solid fa-box"></i>
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-base">Doorstep Pickup</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Courier partner collects parcel from your doorstep or origin.
+              </p>
+            </div>
+
+            <div class="text-indigo-400 text-xs py-1 lg:py-0"><i class="fa-solid fa-caret-right hidden lg:inline"></i><i class="fa-solid fa-caret-down lg:hidden"></i></div>
+
+            <!-- Step 3: In Transit -->
+            <div class="journey-card w-full lg:w-56 p-6 rounded-3xl border border-rose-200/70 shadow-sm text-center lg:-rotate-1">
+              <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mx-auto mb-4 text-rose-600 text-lg">
+                <i class="fa-solid fa-truck-fast"></i>
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-base">In Transit</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Consignment speeds through national air &amp; surface carrier routes.
+              </p>
+            </div>
+
+            <div class="text-indigo-400 text-xs py-1 lg:py-0"><i class="fa-solid fa-caret-right hidden lg:inline"></i><i class="fa-solid fa-caret-down lg:hidden"></i></div>
+
+            <!-- Step 4: Out for Delivery -->
+            <div class="journey-card w-full lg:w-56 p-6 rounded-3xl border border-rose-200/70 shadow-sm text-center lg:rotate-2">
+              <div class="w-12 h-12 rounded-full bg-white shadow-sm flex items-center justify-center mx-auto mb-4 text-emerald-600 text-lg">
+                <i class="fa-solid fa-truck"></i>
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-base">Out for Delivery</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Assigned rider is en route to recipient with live tracking.
+              </p>
+            </div>
+
+            <div class="text-indigo-400 text-xs py-1 lg:py-0"><i class="fa-solid fa-caret-right hidden lg:inline"></i><i class="fa-solid fa-caret-down lg:hidden"></i></div>
+
+            <!-- Step 5: Delivered -->
+            <div class="journey-card w-full lg:w-56 p-6 rounded-3xl border border-rose-200/70 shadow-sm text-center lg:-rotate-2">
+              <div class="w-12 h-12 rounded-full bg-emerald-500 shadow-sm flex items-center justify-center mx-auto mb-4 text-white text-lg">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-base">Delivered</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Consignment safely delivered with instant digital POD confirmation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 2. SERVICES PAGE (WITH LOCK 18012024) ==================== -->
+    <section id="page-services" class="page-view hidden page-animate py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-sarvexaOrange-600">Our Logistics Solutions</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-sarvexaBlue-800 mt-1">Courier, Cargo &amp; SmartAlix Services</h2>
+            <p class="text-slate-600 text-sm mt-1">Comprehensive domestic, international, and franchise services from Udaipur.</p>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="requestSectionUnlock('services')" id="btn-unlock-services"
+                    class="inline-flex items-center gap-2 bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow transition">
+              <i class="fa-solid fa-lock text-sarvexaOrange-500"></i>
+              <span>Service Lock (Unlock to Add/Edit)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Admin Add New Service Panel -->
+        <div id="services-admin-panel" class="hidden mb-8 bg-amber-50 border-2 border-amber-300 rounded-2xl p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-bold text-sarvexaBlue-900 flex items-center gap-2">
+              <i class="fa-solid fa-lock-open text-amber-600"></i>
+              <span>Service Manager Unlocked — Add or Manage Services</span>
+            </h3>
+            <span class="text-xs font-semibold bg-amber-200 text-amber-900 px-2.5 py-1 rounded-full">Admin Mode</span>
+          </div>
+          <form onsubmit="addNewService(event)" class="grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-3">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Service Title</label>
+              <input type="text" id="new-service-title" required placeholder="e.g., Cold Chain Courier"
+                     class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Category Tag</label>
+              <input type="text" id="new-service-tag" required placeholder="e.g., Express / B2B"
+                     class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            </div>
+            <div class="md:col-span-5">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Description</label>
+              <input type="text" id="new-service-desc" required placeholder="Enter service details..."
+                     class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            </div>
+            <div class="md:col-span-2 flex items-end">
+              <button type="submit" class="w-full bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold py-2 px-4 rounded-xl text-sm transition">
+                <i class="fa-solid fa-plus mr-1"></i> Add Service
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Services Grid -->
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. WHO WE ARE PAGE (LOCKED WITH 18012024 PASSWORD) ==================== -->
+    <section id="page-whoweare" class="page-view hidden page-animate py-12">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-sarvexaOrange-600">Company Identity &amp; Franchise Credentials</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-sarvexaBlue-800 mt-1">Who We Are</h2>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="requestSectionUnlock('whoweare')" id="btn-unlock-whoweare"
+                    class="inline-flex items-center gap-2 bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow transition">
+              <i class="fa-solid fa-lock text-sarvexaOrange-500"></i>
+              <span>Unlock Who We Are (Password: 18012024)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Locked Gate Card -->
+        <div id="whoweare-locked-gate" class="bg-white rounded-2xl border border-slate-200 shadow-lg p-8 sm:p-12 text-center space-y-5">
+          <div class="w-16 h-16 rounded-2xl bg-sarvexaBlue-50 text-sarvexaBlue-800 flex items-center justify-center mx-auto text-3xl border border-sarvexaBlue-100">
+            <i class="fa-solid fa-shield-halved text-sarvexaOrange-500"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold text-sarvexaBlue-900">Protected Section — Who We Are</h3>
+          <p class="text-slate-600 text-sm sm:text-base max-w-lg mx-auto">
+            This section contains verified company credentials, franchise authorization details, and editable corporate profile. Enter the security password to unlock and view/edit.
+          </p>
+          <div class="max-w-xs mx-auto flex gap-2">
+            <input type="password" id="whoweare-inline-pass" placeholder="Enter Password"
+                   onkeydown="if(event.key==='Enter') unlockWhoWeAreInline()"
+                   class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            <button onclick="unlockWhoWeAreInline()" class="bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition shrink-0">
+              Unlock
+            </button>
+          </div>
+          <p id="whoweare-pass-error" class="hidden text-xs text-red-600 font-semibold">Incorrect password! Please enter the valid passcode.</p>
+        </div>
+
+        <!-- Unlocked Content Card -->
+        <div id="whoweare-unlocked-content" class="hidden space-y-6">
+          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2 text-emerald-900 text-sm font-semibold">
+              <i class="fa-solid fa-lock-open text-emerald-600"></i>
+              <span>Who We Are Unlocked! You can read, update the text below, or re-lock this section.</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="saveWhoWeAreText()" class="bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs font-bold px-4 py-2 rounded-lg transition">
+                <i class="fa-solid fa-floppy-disk mr-1"></i> Save Changes
+              </button>
+              <button onclick="lockWhoWeAre()" class="bg-slate-700 hover:bg-slate-800 text-white text-xs font-bold px-4 py-2 rounded-lg transition">
+                <i class="fa-solid fa-lock mr-1"></i> Lock Section
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-6">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-sarvexaOrange-600 mb-1">Company Profile Headline</label>
+              <input type="text" id="whoweare-heading-input"
+                     class="w-full text-xl sm:text-2xl font-bold text-sarvexaBlue-800 bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">About Our Leadership, Vision &amp; Operations (Editable)</label>
+              <textarea id="whoweare-body-input" rows="5"
+                        class="w-full text-sm sm:text-base text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-4 leading-relaxed focus:ring-2 focus:ring-sarvexaOrange-500 outline-none"></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+              <div class="p-5 rounded-xl bg-sarvexaBlue-50 border border-sarvexaBlue-100">
+                <h4 class="font-bold text-sarvexaBlue-900 flex items-center gap-2">
+                  <i class="fa-solid fa-certificate text-sarvexaOrange-500"></i>
+                  <span>SmartAlix Authorized Franchise</span>
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-2">
+                  Sarvexa Global Courier &amp; Cargo operates as an official franchise partner of <strong>SmartAlix Retail Solution Pvt. Ltd.</strong> (<a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer" class="text-sarvexaBlue-700 underline font-semibold">www.smartalix.in</a>), integrating top Indian &amp; global courier networks under one roof.
+                </p>
+              </div>
+              <div class="p-5 rounded-xl bg-sarvexaOrange-50 border border-sarvexaOrange-100">
+                <h4 class="font-bold text-sarvexaBlue-900 flex items-center gap-2">
+                  <i class="fa-solid fa-building-shield text-sarvexaOrange-600"></i>
+                  <span>Udaipur Operations Hub</span>
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-2">
+                  Strategically located at <strong>Near Hotal the Royal Palace, Opposite of Kalptaru College of Narsing, Road No. MDR 11, Aklingpura, Udaipur, 313001</strong> for rapid pickup and dispatch across Rajasthan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. BOOK YOUR SHIPMENT PAGE ==================== -->
+    <section id="page-book" class="page-view hidden page-animate py-12">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-sarvexaOrange-600">Doorstep Pickup &amp; Dispatch</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-sarvexaBlue-800 mt-1">Book Your Shipment</h2>
+          <p class="text-slate-600 text-sm mt-2">Fill in your parcel details below to generate an instant booking request and send directly to our Udaipur dispatch desk via WhatsApp or Email.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+            <form id="shipment-booking-form" onsubmit="handleBookingSubmit(event)" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Sender Name *</label>
+                  <input type="text" id="book-sender-name" required placeholder="Full Name / Company"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Sender Mobile Number *</label>
+                  <input type="tel" id="book-sender-phone" required placeholder="e.g., 98290XXXXX"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Pickup Address &amp; Pincode *</label>
+                <input type="text" id="book-pickup-address" required placeholder="House/Shop No., Area, Udaipur - 313001"
+                       class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Receiver Name *</label>
+                  <input type="text" id="book-receiver-name" required placeholder="Recipient Name"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Destination City / Country &amp; Pincode *</label>
+                  <input type="text" id="book-dest-city" required placeholder="e.g., Mumbai 400001 / USA"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Service Mode *</label>
+                  <select id="book-service-mode" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-sarvexaOrange-500 outline-none">
+                    <option value="Express Air Courier">Express Air Courier</option>
+                    <option value="Standard Surface Courier">Standard Surface Courier</option>
+                    <option value="Heavy Commercial Cargo">Heavy Commercial Cargo</option>
+                    <option value="International Priority">International Priority</option>
+                    <option value="Same-Day Udaipur Local">Same-Day Udaipur Local</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Parcel Type *</label>
+                  <select id="book-parcel-type" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-sarvexaOrange-500 outline-none">
+                    <option value="Documents / Envelope">Documents / Envelope</option>
+                    <option value="Box / Commercial Goods">Box / Commercial Goods</option>
+                    <option value="Fragile / Handicrafts">Fragile / Handicrafts</option>
+                    <option value="Personal Luggage / Clothes">Personal Luggage / Clothes</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Approx. Weight (kg) *</label>
+                  <input type="number" step="0.1" min="0.1" id="book-weight" required value="1.0"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+              </div>
+
+              <div class="pt-2 flex flex-wrap gap-3">
+                <button type="submit" class="flex-1 bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold py-3.5 px-6 rounded-xl shadow transition flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Generate Booking Slip</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Booking Confirmation Sidebar -->
+          <div class="lg:col-span-5 space-y-5">
+            <div id="booking-result-box" class="bg-sarvexaBlue-900 text-white rounded-2xl p-6 shadow-lg space-y-4">
+              <div class="flex items-center justify-between border-b border-white/15 pb-3">
+                <div>
+                  <span class="text-xs uppercase tracking-wider text-sarvexaOrange-500 font-bold">Booking Desk</span>
+                  <h3 class="text-lg font-bold">Instant Dispatch Summary</h3>
+                </div>
+                <i class="fa-solid fa-receipt text-2xl text-sarvexaOrange-500"></i>
+              </div>
+
+              <div id="booking-summary-content" class="text-sm text-slate-200 space-y-2">
+                <p>Complete the form on the left to generate your Booking Reference ID and send your pickup request directly to:</p>
+                <div class="p-3 rounded-xl bg-white/10 text-xs space-y-1">
+                  <div><strong class="text-orange-300">Mobile / WhatsApp:</strong> +91 8290514063</div>
+                  <div><strong class="text-orange-300">Email:</strong> sarvexaglobal26@gmail.com</div>
+                  <div><strong class="text-orange-300">Hub:</strong> Aklingpura, MDR 11, Udaipur 313001</div>
+                </div>
+              </div>
+
+              <div id="booking-action-buttons" class="hidden pt-2 space-y-2.5">
+                <a id="booking-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
+                   class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-sm transition">
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                  <span>Confirm via WhatsApp (8290514063)</span>
+                </a>
+                <a id="booking-email-link" href="#"
+                   class="w-full bg-white text-sarvexaBlue-900 hover:bg-slate-100 font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-sm transition">
+                  <i class="fa-solid fa-envelope text-sarvexaOrange-600"></i>
+                  <span>Send via Email (sarvexaglobal26@gmail.com)</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-sarvexaOrange-50 text-sarvexaOrange-600 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-award"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-sarvexaBlue-800">Multi-Courier Network Advantage</h4>
+                  <p class="text-xs text-slate-600 mt-0.5">
+                    As an authorized <a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer" class="text-sarvexaOrange-600 font-semibold underline">SmartAlix</a> franchise, we select the fastest carrier for your destination pincode.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. REVIEWS OF INDIAN PEOPLE (LOCKED ADD WITH 18012024) ==================== -->
+    <section id="page-reviews" class="page-view hidden page-animate py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-sarvexaOrange-600">Customer Testimonials</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-sarvexaBlue-800 mt-1">Reviews of Indian People</h2>
+            <p class="text-slate-600 text-sm mt-1">Verified feedback from customers across Udaipur, Rajasthan, and India.</p>
+          </div>
+
+          <button onclick="requestSectionUnlock('reviews')" id="btn-unlock-reviews"
+                  class="inline-flex items-center gap-2 bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow transition">
+            <i class="fa-solid fa-lock text-sarvexaOrange-500"></i>
+            <span>Unlock to Add More Reviews (18012024)</span>
+          </button>
+        </div>
+
+        <!-- Admin Add Indian Review Form -->
+        <div id="reviews-admin-panel" class="hidden mb-8 bg-amber-50 border-2 border-amber-300 rounded-2xl p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-bold text-sarvexaBlue-900 flex items-center gap-2">
+              <i class="fa-solid fa-lock-open text-amber-600"></i>
+              <span>Review Manager Unlocked — Add New Indian Customer Review</span>
+            </h3>
+            <span class="text-xs font-semibold bg-amber-200 text-amber-900 px-2.5 py-1 rounded-full">Admin Mode</span>
+          </div>
+          <form onsubmit="addNewReview(event)" class="grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="md:col-span-3">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Indian Customer Name</label>
+              <input type="text" id="new-review-name" required placeholder="e.g., Rajesh Sharma"
+                     class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">City / State</label>
+              <input type="text" id="new-review-city" required placeholder="e.g., Udaipur, RJ"
+                     class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Rating (1-5)</label>
+              <select id="new-review-rating" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white outline-none">
+                <option value="5">5 Stars ★★★★★</option>
+                <option value="4">4 Stars ★★★★☆</option>
+                <option value="3">3 Stars ★★★☆☆</option>
+              </select>
+            </div>
+            <div class="md:col-span-3">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Review Message</label>
+              <input type="text" id="new-review-text" required placeholder="Write customer experience..."
+                     class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+            </div>
+            <div class="md:col-span-2 flex items-end">
+              <button type="submit" class="w-full bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold py-2 px-4 rounded-xl text-sm transition">
+                <i class="fa-solid fa-plus mr-1"></i> Add Review
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. ABOUT & LOCATION PAGE ==================== -->
+    <section id="page-about" class="page-view hidden page-animate py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-sarvexaOrange-600">About Sarvexa Global Courier &amp; Cargo</span>
+            <h2 id="site-about-title" class="text-2xl sm:text-4xl font-extrabold text-sarvexaBlue-800">
+              Connecting Udaipur to Every Corner of India &amp; the Globe
+            </h2>
+            <p id="site-about-body" class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Sarvexa Global Courier &amp; Cargo is a premier logistics, express courier, and commercial freight provider based in Aklingpura, Udaipur (313001). Proudly operating as an Authorized Franchise Partner of SmartAlix Retail Solution Pvt. Ltd., we empower local businesses, artisans, students, and families with seamless domestic and international shipping.
+            </p>
+
+            <div class="p-5 rounded-2xl bg-sarvexaBlue-50 border border-sarvexaBlue-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div class="text-xs font-bold uppercase text-sarvexaOrange-600">Authorized Franchise Network</div>
+                <div class="text-lg font-bold text-sarvexaBlue-900">SmartAlix (www.smartalix.in)</div>
+                <p class="text-xs text-slate-600 mt-1">Official logistics &amp; multi-service franchise partner delivering reliable digital and physical supply-chain solutions.</p>
+              </div>
+              <a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer"
+                 class="shrink-0 bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl transition inline-flex items-center gap-2">
+                <span>Open SmartAlix.in</span>
+                <i class="fa-solid fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact & Address Card -->
+          <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8 space-y-5">
+            <h3 class="text-xl font-bold text-sarvexaBlue-800 border-b border-slate-100 pb-3">Head Office &amp; Contact Details</h3>
+
+            <div class="space-y-4 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sarvexaOrange-50 text-sarvexaOrange-600 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-location-dot text-lg"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-slate-800">Office Location</div>
+                  <p id="about-address-text" class="text-slate-600 mt-0.5 leading-relaxed">
+                    Near Hotal the Royal Palace, Opposite of Kalptaru College of Narsing, Road No. MDR 11, Aklingpura, Udaipur, 313001
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sarvexaBlue-50 text-sarvexaBlue-700 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-phone text-lg"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-slate-800">Phone &amp; WhatsApp Support</div>
+                  <a href="tel:+918290514063" id="about-phone-text" class="text-sarvexaBlue-700 font-semibold hover:underline block mt-0.5">+91 8290514063</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-sarvexaOrange-50 text-sarvexaOrange-600 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-envelope text-lg"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-slate-800">Official Email</div>
+                  <a href="mailto:sarvexaglobal26@gmail.com" id="about-email-text" class="text-sarvexaBlue-700 font-semibold hover:underline block mt-0.5">sarvexaglobal26@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="https://www.google.com/maps/search/?api=1&query=Near+Hotel+the+Royal+Palace+Kalptaru+College+of+Nursing+MDR+11+Eklingpura+Udaipur+313001"
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-sm transition shadow-sm">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <span>Open Location on Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. RATE CALCULATOR PAGE (WITH LOCK 18012024) ==================== -->
+    <section id="page-calculator" class="page-view hidden page-animate py-12">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-sarvexaOrange-600">Instant Shipping Estimator</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-sarvexaBlue-800 mt-1">Courier &amp; Cargo Rate Calculator</h2>
+            <p class="text-slate-600 text-sm mt-1">Calculate estimated shipping charges based on destination zone, transport mode, and parcel weight.</p>
+          </div>
+
+          <button onclick="requestSectionUnlock('calculator')" id="btn-unlock-calculator"
+                  class="inline-flex items-center gap-2 bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow transition">
+            <i class="fa-solid fa-lock text-sarvexaOrange-500"></i>
+            <span>Rate Lock (Unlock to Change Rates)</span>
+          </button>
+        </div>
+
+        <!-- Admin Rate Editor Panel -->
+        <div id="calculator-admin-panel" class="hidden mb-8 bg-amber-50 border-2 border-amber-300 rounded-2xl p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="font-bold text-sarvexaBlue-900 flex items-center gap-2">
+              <i class="fa-solid fa-lock-open text-amber-600"></i>
+              <span>Rate Tariff Editor Unlocked — Modify Base &amp; Per-Kg Rates (₹)</span>
+            </h3>
+            <button onclick="saveCustomRates()" class="bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition">
+              <i class="fa-solid fa-floppy-disk mr-1"></i> Save New Rates
+            </button>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm bg-white rounded-xl overflow-hidden border border-amber-200">
+              <thead class="bg-sarvexaBlue-800 text-white">
+                <tr>
+                  <th class="p-3">Shipping Zone</th>
+                  <th class="p-3">Base Charge (₹)</th>
+                  <th class="p-3">Standard Surface / kg (₹)</th>
+                  <th class="p-3">Express Air / kg (₹)</th>
+                </tr>
+              </thead>
+              <tbody id="rate-editor-tbody" class="divide-y divide-slate-200">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Public Calculator Card -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">Destination Zone</label>
+              <select id="calc-zone" onchange="calculateShippingRate()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-sarvexaOrange-500 outline-none">
+                <option value="local">Local Udaipur (313001 - 313024)</option>
+                <option value="rajasthan">Within Rajasthan (Jaipur, Jodhpur, Kota, etc.)</option>
+                <option value="metro">Metro Cities (Delhi, Mumbai, Ahmedabad, Bengaluru)</option>
+                <option value="roi">Rest of India (All 19,000+ Pincodes)</option>
+                <option value="international">International Global (USA, UK, UAE, Europe, etc.)</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Shipping Mode</label>
+                <select id="calc-mode" onchange="calculateShippingRate()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-sarvexaOrange-500 outline-none">
+                  <option value="surface">Standard Surface / Cargo</option>
+                  <option value="air">Express Air Priority</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Shipment Weight (kg)</label>
+                <input type="number" id="calc-weight" min="0.5" step="0.5" value="1" oninput="calculateShippingRate()"
+                       class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 flex items-center gap-2.5">
+              <i class="fa-solid fa-circle-info text-sarvexaBlue-700 text-base"></i>
+              <span>Volumetric weight (L × B × H / 5000) or actual weight, whichever is higher, applies for commercial cargo.</span>
+            </div>
+          </div>
+
+          <!-- Calculated Quote Output -->
+          <div class="lg:col-span-5 bg-gradient-to-br from-sarvexaBlue-900 to-sarvexaBlue-800 text-white rounded-2xl p-6 sm:p-8 shadow-xl flex flex-col justify-between space-y-6">
+            <div>
+              <span class="text-xs uppercase tracking-wider text-sarvexaOrange-500 font-bold">Estimated Freight Quote</span>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-4xl sm:text-5xl font-extrabold text-white" id="calc-total-price">₹90</span>
+                <span class="text-xs text-slate-300">approx. incl. handling</span>
+              </div>
+              <div id="calc-breakdown" class="mt-4 text-xs text-slate-300 space-y-1 border-t border-white/15 pt-3">
+                <div>Base Charge: ₹40 | Weight Charge (1 kg): ₹50</div>
+                <div>Estimated Delivery: Same Day / 24 Hours</div>
+              </div>
+            </div>
+
+            <div class="space-y-2.5">
+              <button onclick="proceedFromCalcToBook()" class="w-full bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2 text-sm shadow">
+                <i class="fa-solid fa-box-open"></i>
+                <span>Book at This Rate</span>
+              </button>
+              <a href="https://wa.me/918290514063?text=Hello%20Sarvexa%20Global,%20I%20checked%20a%20rate%20on%20your%20website%20and%20want%20to%20confirm%20pickup."
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full bg-white/10 hover:bg-white/20 text-white font-semibold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 text-xs">
+                <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                <span>Ask Bulk Discount on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. 24x7 HELPDESK, LIVE AWB TRACKER & TICKET PORTAL ==================== -->
+    <section id="page-helpdesk" class="page-view hidden page-animate py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <!-- Helpdesk Top Banner -->
+        <div class="bg-gradient-to-r from-sarvexaBlue-900 via-sarvexaBlue-800 to-sarvexaBlue-900 rounded-3xl p-6 sm:p-10 text-white shadow-xl relative overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+            <div class="lg:col-span-7 space-y-3">
+              <span class="inline-flex items-center gap-2 bg-sarvexaOrange-500/20 border border-sarvexaOrange-500/40 text-orange-300 text-xs font-bold uppercase tracking-widest px-3.5 py-1 rounded-full">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                24×7 Sarvexa Customer Helpdesk
+              </span>
+              <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+                Live AWB Tracking, Instant FAQs &amp; Priority Support
+              </h2>
+              <p class="text-sm sm:text-base text-slate-200 max-w-2xl">
+                Track any consignment in real time, raise a support ticket for pickup or billing assistance, or connect directly with our Udaipur &amp; SmartAlix dispatch team.
+              </p>
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a href="tel:+918290514063" class="bg-white text-sarvexaBlue-900 hover:bg-slate-100 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl inline-flex items-center gap-2 transition">
+                  <i class="fa-solid fa-phone text-sarvexaOrange-500"></i>
+                  <span>Call Desk: +91 8290514063</span>
+                </a>
+                <a href="https://wa.me/918290514063?text=Hello%20Sarvexa%20Helpdesk,%20I%20need%20assistance%20with%20my%20shipment." target="_blank" rel="noopener noreferrer"
+                   class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl inline-flex items-center gap-2 transition">
+                  <i class="fa-brands fa-whatsapp text-base"></i>
+                  <span>WhatsApp Live Support</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Live AWB Tracker Box -->
+            <div class="lg:col-span-5 bg-white text-slate-800 rounded-2xl p-6 shadow-xl space-y-4">
+              <div class="flex items-center justify-between">
+                <h3 class="font-extrabold text-sarvexaBlue-900 text-base flex items-center gap-2">
+                  <i class="fa-solid fa-magnifying-glass-location text-sarvexaOrange-500"></i>
+                  <span>Quick AWB / Shipment Tracker</span>
+                </h3>
+                <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">Live Status</span>
+              </div>
+
+              <div class="flex gap-2">
+                <input type="text" id="helpdesk-awb-input" placeholder="Enter AWB (e.g., SRV102938)"
+                       onkeydown="if(event.key==='Enter') trackShipmentAWB()"
+                       class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm uppercase focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                <button onclick="trackShipmentAWB()" class="bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold px-5 py-2.5 rounded-xl text-sm transition shrink-0">
+                  Track
+                </button>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2 text-[11px] text-slate-500">
+                <span>Try sample AWBs:</span>
+                <button onclick="quickFillAWB('SRV102938')" class="underline font-bold text-sarvexaBlue-700 hover:text-sarvexaOrange-600">SRV102938</button>
+                <span>&bull;</span>
+                <button onclick="quickFillAWB('SRV456789')" class="underline font-bold text-sarvexaBlue-700 hover:text-sarvexaOrange-600">SRV456789</button>
+              </div>
+
+              <!-- Live Tracking Timeline Result -->
+              <div id="awb-tracking-result" class="hidden pt-3 border-t border-slate-200 space-y-3">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Middle Grid: Instant FAQ Accordion + Raise a Support Ticket -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Left: Instant FAQ Accordion (6 cols) -->
+          <div class="lg:col-span-6 space-y-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-sarvexaOrange-600">Self-Service Knowledge Base</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-sarvexaBlue-900 mt-1">Frequently Asked Questions</h3>
+            </div>
+
+            <div class="space-y-3" id="helpdesk-faq-list">
+              <!-- FAQ 1 -->
+              <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+                <button onclick="toggleFaq(0)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-sm text-sarvexaBlue-900 hover:bg-slate-50 transition">
+                  <span>1. What are the doorstep pickup timings in Udaipur?</span>
+                  <i class="fa-solid fa-chevron-down text-sarvexaOrange-500 transition-transform" id="faq-icon-0"></i>
+                </button>
+                <div id="faq-body-0" class="px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  We offer free doorstep pickups across Aklingpura, MDR 11, and all Udaipur PIN codes from <strong>9:30 AM to 7:30 PM (Monday to Saturday)</strong>. Same-day dispatch cut-off is 5:00 PM for air parcels.
+                </div>
+              </div>
+
+              <!-- FAQ 2 -->
+              <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+                <button onclick="toggleFaq(1)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-sm text-sarvexaBlue-900 hover:bg-slate-50 transition">
+                  <span>2. How do international shipping &amp; customs clearance work?</span>
+                  <i class="fa-solid fa-chevron-down text-sarvexaOrange-500 transition-transform" id="faq-icon-1"></i>
+                </button>
+                <div id="faq-body-1" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  Through our DHL, FedEx, and SmartAlix global partnerships, we ship documents, commercial samples, and personal baggage to 220+ countries. KYC (Aadhaar/Passport) and commercial invoice documentation are handled seamlessly by our Udaipur desk.
+                </div>
+              </div>
+
+              <!-- FAQ 3 -->
+              <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+                <button onclick="toggleFaq(2)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-sm text-sarvexaBlue-900 hover:bg-slate-50 transition">
+                  <span>3. How do I claim insurance for fragile or high-value cargo?</span>
+                  <i class="fa-solid fa-chevron-down text-sarvexaOrange-500 transition-transform" id="faq-icon-2"></i>
+                </button>
+                <div id="faq-body-2" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  Declare the invoice value at the time of booking to opt for transit risk coverage. In the rare event of transit damage or loss, raise a claim ticket within 48 hours of delivery with unboxing photos for priority settlement.
+                </div>
+              </div>
+
+              <!-- FAQ 4 -->
+              <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+                <button onclick="toggleFaq(3)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-sm text-sarvexaBlue-900 hover:bg-slate-50 transition">
+                  <span>4. How can e-commerce sellers open a SmartAlix B2B / COD account?</span>
+                  <i class="fa-solid fa-chevron-down text-sarvexaOrange-500 transition-transform" id="faq-icon-3"></i>
+                </button>
+                <div id="faq-body-3" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  D2C brands, wholesalers, and retailers get pre-negotiated corporate rates starting at ₹19/500g, fast COD remittance, and GST invoicing. Call <strong>8290514063</strong> or visit our Aklingpura branch to activate your SmartAlix multi-carrier account.
+                </div>
+              </div>
+
+              <!-- FAQ 5 -->
+              <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+                <button onclick="toggleFaq(4)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-sm text-sarvexaBlue-900 hover:bg-slate-50 transition">
+                  <span>5. How is volumetric weight calculated for bulky boxes?</span>
+                  <i class="fa-solid fa-chevron-down text-sarvexaOrange-500 transition-transform" id="faq-icon-4"></i>
+                </button>
+                <div id="faq-body-4" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  Volumetric Weight (kg) = (Length × Width × Height in cm) ÷ 5000. Carriers charge based on either the dead scale weight or volumetric weight, whichever is greater.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Raise a Support Ticket Form (6 cols) -->
+          <div class="lg:col-span-6 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-sarvexaOrange-600">Priority Resolution Desk</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-sarvexaBlue-900 mt-1">Raise a Support Ticket</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">Submit your query below to generate an instant Ticket ID and escalate via WhatsApp or Email.</p>
+            </div>
+
+            <form onsubmit="submitSupportTicket(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Your Name *</label>
+                  <input type="text" id="ticket-name" required placeholder="Full Name"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Mobile Number *</label>
+                  <input type="tel" id="ticket-phone" required placeholder="10-digit mobile"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">AWB / Booking Ref (Optional)</label>
+                  <input type="text" id="ticket-awb" placeholder="e.g., SRV102938"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm uppercase focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Issue Category *</label>
+                  <select id="ticket-category" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-sarvexaOrange-500 outline-none">
+                    <option value="Pickup Delay">Pickup Delay / Reschedule</option>
+                    <option value="Tracking Update">Tracking / Delivery Status</option>
+                    <option value="Rate & Billing">Rate Quote &amp; GST Billing</option>
+                    <option value="Damage Claim">Damage / Loss Claim</option>
+                    <option value="Franchise Inquiry">SmartAlix Franchise / B2B Inquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Describe Your Issue *</label>
+                <textarea id="ticket-message" rows="3" required placeholder="Tell us how our team can help you..."
+                          class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white font-bold py-3.5 px-6 rounded-xl shadow transition flex items-center justify-center gap-2 text-sm">
+                <i class="fa-solid fa-ticket text-sarvexaOrange-500"></i>
+                <span>Submit Support Ticket</span>
+              </button>
+            </form>
+
+            <!-- Ticket Generated Banner -->
+            <div id="ticket-created-alert" class="hidden p-4 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase text-emerald-800">Ticket Registered Successfully!</span>
+                <span id="created-ticket-badge" class="text-xs font-black bg-emerald-600 text-white px-2.5 py-0.5 rounded-full">#SRVX-0000</span>
+              </div>
+              <p class="text-xs text-slate-700" id="created-ticket-desc"></p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <a id="ticket-wa-escalate" href="#" target="_blank" rel="noopener noreferrer"
+                   class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5">
+                  <i class="fa-brands fa-whatsapp"></i> Escalate on WhatsApp
+                </a>
+                <a id="ticket-email-escalate" href="#"
+                   class="bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5">
+                  <i class="fa-solid fa-envelope"></i> Email Ticket
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Submitted Tickets & Status Tracker Table -->
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-sarvexaBlue-900">Recent Helpdesk Tickets &amp; Live Status</h3>
+              <p class="text-xs text-slate-500">Track submitted tickets below. Admin (password 18012024) can toggle ticket status.</p>
+            </div>
+            <span class="text-xs font-semibold bg-sarvexaBlue-50 text-sarvexaBlue-800 px-3 py-1.5 rounded-full border border-sarvexaBlue-100">
+              Support Desk: sarvexaglobal26@gmail.com
+            </span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm border-collapse">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                  <th class="p-3 rounded-tl-xl">Ticket ID</th>
+                  <th class="p-3">Customer</th>
+                  <th class="p-3">AWB / Ref</th>
+                  <th class="p-3">Category</th>
+                  <th class="p-3">Issue Summary</th>
+                  <th class="p-3 rounded-tr-xl">Status</th>
+                </tr>
+              </thead>
+              <tbody id="helpdesk-tickets-tbody" class="divide-y divide-slate-200">
+                <!-- Populated dynamically by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FLOATING 24x7 HELPDESK WIDGET BUTTON ==================== -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2">
+    <div id="floating-helpdesk-popover" class="hidden bg-white rounded-2xl shadow-2xl border border-slate-200 w-72 sm:w-80 p-4 space-y-3 mb-1">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-full bg-sarvexaBlue-800 text-white flex items-center justify-center text-xs">
+            <i class="fa-solid fa-headset text-sarvexaOrange-500"></i>
+          </div>
+          <div>
+            <div class="text-xs font-extrabold text-sarvexaBlue-900">Sarvexa 24×7 Helpdesk</div>
+            <div class="text-[10px] text-emerald-600 font-semibold flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Udaipur Desk Online
+            </div>
+          </div>
+        </div>
+        <button onclick="toggleFloatingHelpdesk()" class="text-slate-400 hover:text-slate-700">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-600 leading-relaxed">
+        Need help tracking a parcel, scheduling pickup, or raising a support ticket?
+      </p>
+      <div class="space-y-2">
+        <button onclick="toggleFloatingHelpdesk(); navigateTo('helpdesk')"
+                class="w-full bg-sarvexaBlue-800 hover:bg-sarvexaBlue-700 text-white text-xs font-bold py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 transition">
+          <i class="fa-solid fa-magnifying-glass-location text-sarvexaOrange-500"></i>
+          <span>Open Helpdesk &amp; AWB Tracker</span>
+        </button>
+        <a href="https://wa.me/918290514063?text=Hello%20Sarvexa%20Helpdesk,%20I%20need%20quick%20support." target="_blank" rel="noopener noreferrer"
+           class="w-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 transition">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span>Chat on WhatsApp (8290514063)</span>
+        </a>
+      </div>
+    </div>
+
+    <button onclick="toggleFloatingHelpdesk()"
+            class="bg-sarvexaBlue-900 hover:bg-sarvexaBlue-800 text-white font-bold px-4 py-3 rounded-full shadow-2xl border-2 border-sarvexaOrange-500 flex items-center gap-2.5 text-xs sm:text-sm transition hover:scale-105">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+      <i class="fa-solid fa-headset text-sarvexaOrange-500 text-base"></i>
+      <span>Sarvexa Helpdesk</span>
+    </button>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-sarvexaBlue-900 text-slate-300 border-t border-sarvexaBlue-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Brand & Logo -->
+        <div class="space-y-4">
+          <div class="bg-white rounded-xl p-2 inline-block shadow-sm">
+            <img id="footer-logo-img" src="" alt="Sarvexa Global Courier & Cargo" class="h-14 w-auto object-contain" />
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Sarvexa Global Courier &amp; Cargo — Your trusted partner in Udaipur for domestic express, international air freight, and heavy commercial cargo.
+          </p>
+          <a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-white/10 hover:bg-sarvexaOrange-500 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition">
+            <i class="fa-solid fa-link"></i>
+            <span>Franchise: SmartAlix.in</span>
+          </a>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            <li><button onclick="navigateTo('home')" class="hover:text-sarvexaOrange-500 transition">Home</button></li>
+            <li><button onclick="navigateTo('services')" class="hover:text-sarvexaOrange-500 transition">Services (Lock)</button></li>
+            <li><button onclick="navigateTo('whoweare')" class="hover:text-sarvexaOrange-500 transition">Who We Are (Lock)</button></li>
+            <li><button onclick="navigateTo('book')" class="hover:text-sarvexaOrange-500 transition">Book Your Shipment</button></li>
+            <li><button onclick="navigateTo('reviews')" class="hover:text-sarvexaOrange-500 transition">Indian Customer Reviews (Lock)</button></li>
+            <li><button onclick="navigateTo('calculator')" class="hover:text-sarvexaOrange-500 transition">Rate Calculator (Lock)</button></li>
+            <li><button onclick="navigateTo('helpdesk')" class="hover:text-sarvexaOrange-500 transition">24×7 Helpdesk &amp; Tracker</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-sarvexaOrange-500 transition">About &amp; Location</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact Us</h4>
+          <ul class="space-y-3 text-xs sm:text-sm">
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-sarvexaOrange-500"></i>
+              <a href="tel:+918290514063" class="hover:text-white font-medium">+91 8290514063</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-envelope text-sarvexaOrange-500"></i>
+              <a href="mailto:sarvexaglobal26@gmail.com" class="hover:text-white">sarvexaglobal26@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-globe text-sarvexaOrange-500"></i>
+              <a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer" class="hover:text-white">www.smartalix.in (Franchise)</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Udaipur Address -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Udaipur Branch Address</h4>
+          <p id="footer-address-text" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Near Hotal the Royal Palace, Opposite of Kalptaru College of Narsing, Road No. MDR 11, Aklingpura, Udaipur, 313001
+          </p>
+          <button onclick="openAdminModal()" class="mt-4 inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-sarvexaOrange-500 transition">
+            <i class="fa-solid fa-gear"></i>
+            <span>Owner Customization &amp; Text/Photo Lock</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="border-t border-sarvexaBlue-800 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+        <div>&copy; <span id="current-year"></span> Sarvexa Global Courier &amp; Cargo. All Rights Reserved.</div>
+        <div>Authorized Franchise of <a href="https://www.smartalix.in/" target="_blank" rel="noopener noreferrer" class="text-sarvexaOrange-500 hover:underline font-semibold">SmartAlix Retail Solution Pvt. Ltd.</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PASSWORD UNLOCK MODAL (18012024) ==================== -->
+  <div id="admin-password-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 space-y-5">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-xl bg-sarvexaBlue-50 text-sarvexaBlue-800 flex items-center justify-center text-lg">
+            <i class="fa-solid fa-lock text-sarvexaOrange-500"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sarvexaBlue-900 text-lg">Security Password Required</h3>
+            <p class="text-xs text-slate-500">Enter Admin Lock Password to edit &amp; unlock</p>
+          </div>
+        </div>
+        <button onclick="closeAdminModal()" class="text-slate-400 hover:text-slate-700 p-1">
+          <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-slate-700 mb-1.5">Password</label>
+        <input type="password" id="modal-password-input" placeholder="Enter Password"
+               onkeydown="if(event.key==='Enter') verifyAdminPassword()"
+               class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sarvexaOrange-500 outline-none" />
+        <p id="modal-password-error" class="hidden text-xs text-red-600 font-semibold mt-1.5">Wrong password! Please try again.</p>
+      </div>
+
+      <div class="flex gap-3">
+        <button onclick="closeAdminModal()" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2.5 rounded-xl text-sm transition">
+          Cancel
+        </button>
+        <button onclick="verifyAdminPassword()" class="flex-1 bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white font-bold py-2.5 rounded-xl text-sm transition shadow">
+          Unlock Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SITE TEXT, BACKGROUND PHOTO & LOGO CUSTOMIZER MODAL ==================== -->
+  <div id="customizer-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 my-8 space-y-6">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase text-sarvexaOrange-600">Owner Control Panel (Unlocked)</span>
+          <h3 class="text-xl font-extrabold text-sarvexaBlue-900">Update Text, Background Photo &amp; Logo</h3>
+        </div>
+        <button onclick="closeCustomizerDrawer()" class="text-slate-400 hover:text-slate-700 p-1">
+          <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+      </div>
+
+      <div class="space-y-4 max-h-[65vh] overflow-y-auto pr-1">
+        <!-- 1. Logo Change Option -->
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+          <div class="flex items-center justify-between">
+            <label class="text-xs font-bold uppercase text-sarvexaBlue-800">1. Change Website Logo</label>
+            <button onclick="resetDefaultLogo()" class="text-xs text-sarvexaOrange-600 font-semibold hover:underline">Reset to Original Sarvexa Logo</button>
+          </div>
+          <input type="file" id="custom-logo-file" accept="image/*" onchange="handleLogoUpload(event)"
+                 class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-sarvexaBlue-800 file:text-white hover:file:bg-sarvexaBlue-700" />
+        </div>
+
+        <!-- 2. Background Photo Change Option -->
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+          <div class="flex items-center justify-between">
+            <label class="text-xs font-bold uppercase text-sarvexaBlue-800">2. Change Hero Background Photo</label>
+            <button onclick="resetDefaultBg()" class="text-xs text-sarvexaOrange-600 font-semibold hover:underline">Reset Default Photo</button>
+          </div>
+          <input type="file" id="custom-bg-file" accept="image/*" onchange="handleBgUpload(event)"
+                 class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-sarvexaOrange-500 file:text-white hover:file:bg-sarvexaOrange-600" />
+          <input type="text" id="custom-bg-url" placeholder="Or paste Background Image URL (https://...)"
+                 class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs outline-none" />
+          <div class="flex flex-wrap gap-2 pt-1">
+            <button type="button" onclick="applyPresetBg('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80')" class="text-[11px] bg-white border border-slate-300 px-2.5 py-1 rounded-lg hover:bg-slate-100">Warehouse Fleet</button>
+            <button type="button" onclick="applyPresetBg('https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&q=80')" class="text-[11px] bg-white border border-slate-300 px-2.5 py-1 rounded-lg hover:bg-slate-100">Cargo Ship &amp; Air</button>
+            <button type="button" onclick="applyPresetBg('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1600&q=80')" class="text-[11px] bg-white border border-slate-300 px-2.5 py-1 rounded-lg hover:bg-slate-100">Express Highway Truck</button>
+          </div>
+        </div>
+
+        <!-- 3. Text Content Update Fields -->
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+          <label class="block text-xs font-bold uppercase text-sarvexaBlue-800">3. Update Website Texts, Stats &amp; Contact Details</label>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Hero Main Headline</label>
+            <input type="text" id="edit-hero-title" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Hero Subheadline</label>
+            <textarea id="edit-hero-subtitle" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm"></textarea>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">Satisfaction (%)</label>
+              <input type="text" id="edit-stat-1" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">On-Time (%)</label>
+              <input type="text" id="edit-stat-2" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">PIN Codes (K+)</label>
+              <input type="text" id="edit-stat-3" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-1">Partners (+)</label>
+              <input type="text" id="edit-stat-4" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Why Choose Us Headline</label>
+            <input type="text" id="edit-why-title" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Why Choose Us Description</label>
+            <textarea id="edit-why-subtitle" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">About Us Description</label>
+            <textarea id="edit-about-body" rows="3" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm"></textarea>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Phone Number</label>
+              <input type="text" id="edit-contact-phone" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Email Address</label>
+              <input type="email" id="edit-contact-email" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Branch Address</label>
+            <input type="text" id="edit-contact-address" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-between items-center gap-3 pt-2 border-t border-slate-200">
+        <button onclick="resetAllSiteData()" class="text-xs text-red-600 hover:underline font-semibold">
+          Reset Everything to Factory Default
+        </button>
+        <div class="flex gap-2">
+          <button onclick="closeCustomizerDrawer()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold">
+            Close
+          </button>
+          <button onclick="saveSiteCustomizations()" class="px-5 py-2.5 rounded-xl bg-sarvexaOrange-500 hover:bg-sarvexaOrange-600 text-white text-sm font-bold shadow">
+            Save All Updates
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-banner" class="hidden fixed bottom-5 left-5 z-50 bg-sarvexaBlue-900 text-white px-5 py-3.5 rounded-xl shadow-2xl border border-sarvexaOrange-500 flex items-center gap-3 text-sm font-medium">
+    <i class="fa-solid fa-circle-check text-sarvexaOrange-500 text-lg"></i>
+    <span id="toast-message">Action completed!</span>
+  </div>
+
+  <script>
+    // ==================== SECURITY PASSWORD ====================
+    const ADMIN_PASSCODE = "18012024";
+    let isAdminUnlocked = false;
+    let isWhoWeAreUnlocked = false;
+    let pendingTargetSection = null;
+
+    // ==================== DEFAULT DATA ====================
+    const DEFAULT_BG_URL = "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80";
+
+    const DEFAULT_SITE_CONFIG = {
+      heroTitle: "Fast, Secure & Reliable Global Courier & Cargo Solutions",
+      heroSubtitle: "From urgent documents in Udaipur to heavy commercial cargo across India and 220+ international destinations—Sarvexa Global delivers on time, every time with doorstep pickup and real-time support.",
+      stat1: "96",
+      stat2: "98",
+      stat3: "19",
+      stat4: "500",
+      whyTitle: "Pan-India Logistics Made Fast, Simple & Reliable.",
+      whySubtitle: "From doorstep pickups in metros to deliveries across 19,000+ PIN codes — we power your business with dependable multi-carrier shipping across India.",
+      aboutBody: "Sarvexa Global Courier & Cargo is a premier logistics, express courier, and commercial freight provider based in Aklingpura, Udaipur (313001). Proudly operating as an Authorized Franchise Partner of SmartAlix Retail Solution Pvt. Ltd., we empower local businesses, artisans, students, and families with seamless domestic and international shipping.",
+      whoWeAreHeading: "Trusted Logistics Excellence from Udaipur to the World",
+      whoWeAreBody: "Founded with a mission to simplify courier and commercial freight movement in Rajasthan, Sarvexa Global Courier & Cargo combines personal doorstep service in Udaipur with the national reach of SmartAlix Retail Solution Pvt. Ltd. Whether you are sending urgent legal documents, marble & handicraft exports, e-commerce parcels, or bulk industrial cargo, our team ensures safe packaging, transparent pricing, and timely delivery.",
+      phone: "+91 8290514063",
+      email: "sarvexaglobal26@gmail.com",
+      address: "Near Hotal the Royal Palace, Opposite of Kalptaru College of Narsing, Road No. MDR 11, Aklingpura, Udaipur, 313001",
+      bgUrl: DEFAULT_BG_URL,
+      customLogoDataUrl: ""
+    };
+
+    const DEFAULT_SERVICES = [
+      { id: 1, title: "Domestic Express Courier", tag: "Pan-India", icon: "fa-bolt", desc: "Next-day and 48-hour priority document & parcel delivery across 19,000+ Indian PIN codes." },
+      { id: 2, title: "International Air Cargo", tag: "220+ Countries", icon: "fa-plane-departure", desc: "Fast worldwide courier & export shipments to USA, UK, UAE, Europe & Australia with customs support." },
+      { id: 3, title: "Heavy Surface & B2B Cargo", tag: "Commercial", icon: "fa-truck-moving", desc: "Economical part-truck and full-load freight for marble, handicrafts, electronics, and bulk boxes." },
+      { id: 4, title: "Same-Day Udaipur Local", tag: "Local Hub", icon: "fa-motorcycle", desc: "Instant pickup and same-day delivery across Aklingpura, MDR 11, City Palace, Hiran Magri & Udaipur." },
+      { id: 5, title: "SmartAlix Multi-Carrier Desk", tag: "Franchise", icon: "fa-network-wired", desc: "Compare & book top Indian courier partners under one roof via our official SmartAlix franchise." },
+      { id: 6, title: "E-Commerce & COD Fulfillment", tag: "Business", icon: "fa-boxes-packing", desc: "Dedicated pickup, fragile packaging, and COD remittance support for online sellers & D2C brands." }
+    ];
+
+    const DEFAULT_REVIEWS = [
+      { id: 1, name: "Rajeshwar Singh Rathore", city: "Udaipur, Rajasthan", rating: 5, text: "Sent urgent documents and handicraft samples from Aklingpura to Mumbai. Picked up within 30 minutes and delivered the very next afternoon!" },
+      { id: 2, name: "Priya Sharma", city: "Jaipur, Rajasthan", rating: 5, text: "Best courier service near MDR 11 Udaipur. Very polite staff, transparent rate calculator, and smooth international parcel delivery to London." },
+      { id: 3, name: "Maheshwari Marble & Arts", city: "Udaipur, Rajasthan", rating: 5, text: "We regularly dispatch heavy commercial boxes via Sarvexa Global. Their SmartAlix multi-courier network saves us both time and freight cost." },
+      { id: 4, name: "Dr. Amitabh Joshi", city: "Ahmedabad, Gujarat", rating: 5, text: "Reliable and trustworthy logistics team. My family parcel reached safely without a single scratch. Highly recommended!" }
+    ];
+
+    const DEFAULT_RATES = {
+      local: { label: "Local Udaipur (313001 - 313024)", base: 40, surface: 30, air: 50, eta: "Same Day / 24 Hours" },
+      rajasthan: { label: "Within Rajasthan", base: 50, surface: 45, air: 85, eta: "1 – 2 Business Days" },
+      metro: { label: "Metro Cities (Delhi, Mumbai, etc.)", base: 70, surface: 65, air: 130, eta: "2 – 3 Business Days" },
+      roi: { label: "Rest of India (19,000+ Pincodes)", base: 85, surface: 80, air: 160, eta: "3 – 5 Business Days" },
+      international: { label: "International Global (USA/UK/UAE)", base: 950, surface: 750, air: 1250, eta: "4 – 7 Business Days" }
+    };
+
+    const SAMPLE_AWBS = {
+      "SRV102938": {
+        awb: "SRV102938",
+        carrier: "Blue Dart Air Express (via SmartAlix)",
+        origin: "Aklingpura Hub, Udaipur (313001)",
+        destination: "Andheri East, Mumbai (400069)",
+        status: "Out for Delivery",
+        eta: "Expected Today by 6:00 PM",
+        steps: [
+          { time: "Yesterday, 03:15 PM", title: "Picked Up from Sender", loc: "MDR 11, Aklingpura, Udaipur", done: true },
+          { time: "Yesterday, 08:40 PM", title: "Departed Udaipur Air Hub", loc: "Udaipur Airport Cargo Terminal", done: true },
+          { time: "Today, 06:10 AM", title: "Arrived at Destination Hub", loc: "Mumbai Sort Facility", done: true },
+          { time: "Today, 10:25 AM", title: "Out for Delivery", loc: "Andheri Delivery Center", done: true }
+        ]
+      },
+      "SRV456789": {
+        awb: "SRV456789",
+        carrier: "Delhivery Surface Cargo (via SmartAlix)",
+        origin: "Udaipur, Rajasthan (313001)",
+        destination: "Okhla Phase II, New Delhi (110020)",
+        status: "In Transit",
+        eta: "Expected Tomorrow",
+        steps: [
+          { time: "10 Dec, 04:00 PM", title: "Shipment Picked Up", loc: "Udaipur Branch Office", done: true },
+          { time: "11 Dec, 02:15 AM", title: "In Transit via Jaipur Hub", loc: "Jaipur National Highway Hub", done: true },
+          { time: "Expected", title: "Out for Delivery", loc: "New Delhi Hub", done: false }
+        ]
+      }
+    };
+
+    const DEFAULT_TICKETS = [
+      { id: "SRVX-4102", name: "Vikramaditya Mehta", phone: "98291XXXXX", awb: "SRV102938", category: "Tracking Update", message: "Please share delivery boy contact number for Mumbai delivery.", status: "In Progress" },
+      { id: "SRVX-3988", name: "Neha Agarwal", phone: "94142XXXXX", awb: "N/A", category: "Rate & Billing", message: "Need monthly B2B corporate quotation for 50 parcels/month from Udaipur.", status: "Resolved" }
+    ];
+
+    // ==================== STATE LOADING ====================
+    let siteConfig = JSON.parse(localStorage.getItem("sarvexa_site_config_v2")) || { ...DEFAULT_SITE_CONFIG };
+    let servicesList = JSON.parse(localStorage.getItem("sarvexa_services_v2")) || [...DEFAULT_SERVICES];
+    let reviewsList = JSON.parse(localStorage.getItem("sarvexa_reviews_v2")) || [...DEFAULT_REVIEWS];
+    let shippingRates = JSON.parse(localStorage.getItem("sarvexa_rates_v2")) || JSON.parse(JSON.stringify(DEFAULT_RATES));
+    let helpdeskTickets = JSON.parse(localStorage.getItem("sarvexa_tickets_v2")) || [...DEFAULT_TICKETS];
+
+    // ==================== NAVIGATION ====================
+    function navigateTo(pageId) {
+      document.querySelectorAll(".page-view").forEach(el => el.classList.add("hidden"));
+      const target = document.getElementById("page-" + pageId);
+      if (target) {
+        target.classList.remove("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        if (btn.dataset.page === pageId) btn.classList.add("nav-link-active");
+        else btn.classList.remove("nav-link-active");
+      });
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById("mobile-menu");
+      const icon = document.getElementById("mobile-menu-icon");
+      menu.classList.toggle("hidden");
+      icon.classList.toggle("fa-bars");
+      icon.classList.toggle("fa-xmark");
+    }
+
+    function bookPresetService(serviceModeName) {
+      navigateTo("book");
+      const select = document.getElementById("book-service-mode");
+      if (select) {
+        for (let i = 0; i < select.options.length; i++) {
+          if (select.options[i].value === serviceModeName) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+      showToast("Selected: " + serviceModeName);
+    }
+
+    // ==================== PASSWORD & ADMIN LOCK SYSTEM (18012024) ====================
+    function openAdminModal(targetSection = null) {
+      pendingTargetSection = targetSection;
+      if (isAdminUnlocked) {
+        if (!targetSection) openCustomizerDrawer();
+        return;
+      }
+      document.getElementById("modal-password-input").value = "";
+      document.getElementById("modal-password-error").classList.add("hidden");
+      document.getElementById("admin-password-modal").classList.remove("hidden");
+      setTimeout(() => document.getElementById("modal-password-input").focus(), 100);
+    }
+
+    function closeAdminModal() {
+      document.getElementById("admin-password-modal").classList.add("hidden");
+      pendingTargetSection = null;
+    }
+
+    function requestSectionUnlock(sectionName) {
+      if (isAdminUnlocked) {
+        applyAdminUIState();
+        showToast("Section is already unlocked!");
+        return;
+      }
+      openAdminModal(sectionName);
+    }
+
+    function verifyAdminPassword() {
+      const entered = document.getElementById("modal-password-input").value.trim();
+      if (entered === ADMIN_PASSCODE) {
+        isAdminUnlocked = true;
+        isWhoWeAreUnlocked = true;
+        closeAdminModal();
+        applyAdminUIState();
+        showToast("Unlocked! Admin & Edit Controls Enabled.");
+        if (!pendingTargetSection) {
+          openCustomizerDrawer();
+        }
+      } else {
+        document.getElementById("modal-password-error").classList.remove("hidden");
+      }
+    }
+
+    function lockAdminMode() {
+      isAdminUnlocked = false;
+      isWhoWeAreUnlocked = false;
+      applyAdminUIState();
+      closeCustomizerDrawer();
+      showToast("All sections locked.");
+    }
+
+    function applyAdminUIState() {
+      const banner = document.getElementById("admin-active-banner");
+      const lockIcon = document.getElementById("admin-lock-icon");
+      const btnLabel = document.getElementById("admin-btn-label");
+
+      if (isAdminUnlocked) {
+        banner.classList.remove("hidden");
+        lockIcon.className = "fa-solid fa-lock-open text-emerald-400";
+        btnLabel.textContent = "Admin Unlocked";
+
+        document.getElementById("services-admin-panel").classList.remove("hidden");
+        document.getElementById("reviews-admin-panel").classList.remove("hidden");
+        document.getElementById("calculator-admin-panel").classList.remove("hidden");
+
+        document.querySelectorAll(".service-lock-badge, .whoweare-lock-badge, .review-lock-badge, .rate-lock-badge").forEach(el => {
+          el.className = "fa-solid fa-lock-open text-[10px] text-emerald-600";
+        });
+      } else {
+        banner.classList.add("hidden");
+        lockIcon.className = "fa-solid fa-lock text-sarvexaOrange-500";
+        btnLabel.textContent = "Admin Lock";
+
+        document.getElementById("services-admin-panel").classList.add("hidden");
+        document.getElementById("reviews-admin-panel").classList.add("hidden");
+        document.getElementById("calculator-admin-panel").classList.add("hidden");
+
+        document.querySelectorAll(".service-lock-badge, .whoweare-lock-badge, .review-lock-badge, .rate-lock-badge").forEach(el => {
+          el.className = "fa-solid fa-lock text-[10px] text-slate-400";
+        });
+      }
+
+      updateWhoWeAreGate();
+      renderServices();
+      renderReviews();
+      renderRateEditor();
+      renderHelpdeskTickets();
+    }
+
+    // ==================== WHO WE ARE LOCK (18012024) ====================
+    function unlockWhoWeAreInline() {
+      const pass = document.getElementById("whoweare-inline-pass").value.trim();
+      if (pass === ADMIN_PASSCODE) {
+        isWhoWeAreUnlocked = true;
+        isAdminUnlocked = true;
+        document.getElementById("whoweare-pass-error").classList.add("hidden");
+        applyAdminUIState();
+        showToast("Who We Are Unlocked!");
+      } else {
+        document.getElementById("whoweare-pass-error").classList.remove("hidden");
+      }
+    }
+
+    function lockWhoWeAre() {
+      isWhoWeAreUnlocked = false;
+      document.getElementById("whoweare-inline-pass").value = "";
+      updateWhoWeAreGate();
+      showToast("Who We Are section locked.");
+    }
+
+    function updateWhoWeAreGate() {
+      const gate = document.getElementById("whoweare-locked-gate");
+      const content = document.getElementById("whoweare-unlocked-content");
+      if (isWhoWeAreUnlocked || isAdminUnlocked) {
+        gate.classList.add("hidden");
+        content.classList.remove("hidden");
+        document.getElementById("whoweare-heading-input").value = siteConfig.whoWeAreHeading;
+        document.getElementById("whoweare-body-input").value = siteConfig.whoWeAreBody;
+      } else {
+        gate.classList.remove("hidden");
+        content.classList.add("hidden");
+      }
+    }
+
+    function saveWhoWeAreText() {
+      siteConfig.whoWeAreHeading = document.getElementById("whoweare-heading-input").value.trim() || siteConfig.whoWeAreHeading;
+      siteConfig.whoWeAreBody = document.getElementById("whoweare-body-input").value.trim() || siteConfig.whoWeAreBody;
+      localStorage.setItem("sarvexa_site_config_v2", JSON.stringify(siteConfig));
+      showToast("Who We Are details saved!");
+    }
+
+    // ==================== SERVICES MANAGEMENT ====================
+    function renderServices() {
+      const grid = document.getElementById("services-grid");
+      grid.innerHTML = servicesList.map(svc => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-xl bg-sarvexaBlue-50 text-sarvexaBlue-700 flex items-center justify-center text-xl">
+                <i class="fa-solid ${svc.icon || 'fa-box'}"></i>
+              </div>
+              <span class="text-xs font-bold bg-sarvexaOrange-50 text-sarvexaOrange-600 px-3 py-1 rounded-full border border-sarvexaOrange-100">${svc.tag}</span>
+            </div>
+            <h3 class="text-lg font-bold text-sarvexaBlue-800">${svc.title}</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">${svc.desc}</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <button onclick="navigateTo('book')" class="text-xs font-bold text-sarvexaBlue-700 hover:text-sarvexaOrange-600 flex items-center gap-1">
+              <span>Book This Service</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            ${isAdminUnlocked ? `
+              <button onclick="deleteService(${svc.id})" class="text-xs text-red-600 hover:text-red-800 font-semibold">
+                <i class="fa-solid fa-trash"></i> Delete
+              </button>
+            ` : ''}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function addNewService(e) {
+      e.preventDefault();
+      if (!isAdminUnlocked) return;
+      const title = document.getElementById("new-service-title").value.trim();
+      const tag = document.getElementById("new-service-tag").value.trim();
+      const desc = document.getElementById("new-service-desc").value.trim();
+      servicesList.push({ id: Date.now(), title, tag, desc, icon: "fa-truck-fast" });
+      localStorage.setItem("sarvexa_services_v2", JSON.stringify(servicesList));
+      e.target.reset();
+      renderServices();
+      showToast("New service added!");
+    }
+
+    function deleteService(id) {
+      if (!isAdminUnlocked) return;
+      servicesList = servicesList.filter(s => s.id !== id);
+      localStorage.setItem("sarvexa_services_v2", JSON.stringify(servicesList));
+      renderServices();
+      showToast("Service removed.");
+    }
+
+    // ==================== INDIAN CUSTOMER REVIEWS ====================
+    function renderReviews() {
+      const grid = document.getElementById("reviews-grid");
+      grid.innerHTML = reviewsList.map(rev => {
+        const stars = "★".repeat(rev.rating) + "☆".repeat(5 - rev.rating);
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-500 text-base tracking-wider">${stars}</span>
+                <span class="text-[11px] font-semibold bg-emerald-50 text-emerald-700 px-2.5 py-0.5 rounded-full">Verified India</span>
+              </div>
+              <p class="text-sm text-slate-700 italic leading-relaxed">"${rev.text}"</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-sarvexaBlue-800 text-white font-bold text-xs flex items-center justify-center">
+                  ${rev.name.charAt(0).toUpperCase()}
+                </div>
+                <div>
+                  <div class="font-bold text-sm text-sarvexaBlue-900">${rev.name}</div>
+                  <div class="text-xs text-slate-500"><i class="fa-solid fa-location-dot text-sarvexaOrange-500 mr-1"></i>${rev.city}</div>
+                </div>
+              </div>
+              ${isAdminUnlocked ? `
+                <button onclick="deleteReview(${rev.id})" class="text-xs text-red-600 hover:text-red-800 font-semibold">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function addNewReview(e) {
+      e.preventDefault();
+      if (!isAdminUnlocked) return;
+      const name = document.getElementById("new-review-name").value.trim();
+      const city = document.getElementById("new-review-city").value.trim();
+      const rating = parseInt(document.getElementById("new-review-rating").value, 10);
+      const text = document.getElementById("new-review-text").value.trim();
+      reviewsList.unshift({ id: Date.now(), name, city, rating, text });
+      localStorage.setItem("sarvexa_reviews_v2", JSON.stringify(reviewsList));
+      e.target.reset();
+      renderReviews();
+      showToast("Indian customer review added!");
+    }
+
+    function deleteReview(id) {
+      if (!isAdminUnlocked) return;
+      reviewsList = reviewsList.filter(r => r.id !== id);
+      localStorage.setItem("sarvexa_reviews_v2", JSON.stringify(reviewsList));
+      renderReviews();
+      showToast("Review deleted.");
+    }
+
+    // ==================== RATE CALCULATOR & ADMIN RATE EDITOR ====================
+    function calculateShippingRate() {
+      const zoneKey = document.getElementById("calc-zone").value;
+      const mode = document.getElementById("calc-mode").value;
+      const weight = Math.max(0.5, parseFloat(document.getElementById("calc-weight").value) || 1);
+      const z = shippingRates[zoneKey];
+      const perKg = mode === "air" ? z.air : z.surface;
+      const weightCharge = Math.round(weight * perKg);
+      const total = z.base + weightCharge;
+
+      document.getElementById("calc-total-price").textContent = "₹" + total;
+      document.getElementById("calc-breakdown").innerHTML = `
+        <div>Base Charge: ₹${z.base} | Weight Charge (${weight} kg × ₹${perKg}): ₹${weightCharge}</div>
+        <div>Estimated Delivery: <strong>${z.eta}</strong></div>
+      `;
+    }
+
+    function renderRateEditor() {
+      const tbody = document.getElementById("rate-editor-tbody");
+      tbody.innerHTML = Object.keys(shippingRates).map(key => {
+        const r = shippingRates[key];
+        return `
+          <tr>
+            <td class="p-3 font-semibold text-slate-800">${r.label}</td>
+            <td class="p-3"><input type="number" id="rate-base-${key}" value="${r.base}" class="w-24 px-2 py-1 border rounded-lg" /></td>
+            <td class="p-3"><input type="number" id="rate-surface-${key}" value="${r.surface}" class="w-24 px-2 py-1 border rounded-lg" /></td>
+            <td class="p-3"><input type="number" id="rate-air-${key}" value="${r.air}" class="w-24 px-2 py-1 border rounded-lg" /></td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function saveCustomRates() {
+      if (!isAdminUnlocked) return;
+      Object.keys(shippingRates).forEach(key => {
+        shippingRates[key].base = parseFloat(document.getElementById(`rate-base-${key}`).value) || shippingRates[key].base;
+        shippingRates[key].surface = parseFloat(document.getElementById(`rate-surface-${key}`).value) || shippingRates[key].surface;
+        shippingRates[key].air = parseFloat(document.getElementById(`rate-air-${key}`).value) || shippingRates[key].air;
+      });
+      localStorage.setItem("sarvexa_rates_v2", JSON.stringify(shippingRates));
+      calculateShippingRate();
+      showToast("Shipping tariff rates updated!");
+    }
+
+    function proceedFromCalcToBook() {
+      const weight = document.getElementById("calc-weight").value;
+      const mode = document.getElementById("calc-mode").value === "air" ? "Express Air Courier" : "Standard Surface Courier";
+      navigateTo("book");
+      document.getElementById("book-weight").value = weight;
+      document.getElementById("book-service-mode").value = mode;
+    }
+
+    // ==================== SHIPMENT BOOKING HANDLER ====================
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      const sender = document.getElementById("book-sender-name").value.trim();
+      const phone = document.getElementById("book-sender-phone").value.trim();
+      const pickup = document.getElementById("book-pickup-address").value.trim();
+      const receiver = document.getElementById("book-receiver-name").value.trim();
+      const dest = document.getElementById("book-dest-city").value.trim();
+      const mode = document.getElementById("book-service-mode").value;
+      const type = document.getElementById("book-parcel-type").value;
+      const weight = document.getElementById("book-weight").value;
+      const refId = "SRVX-" + Math.floor(100000 + Math.random() * 900000);
+
+      const summaryText = `New Shipment Booking (${refId})
+Sender: ${sender} (${phone})
+Pickup: ${pickup}
+Receiver: ${receiver}
+Destination: ${dest}
+Mode: ${mode} | Type: ${type} | Weight: ${weight} kg`;
+
+      document.getElementById("booking-summary-content").innerHTML = `
+        <div class="p-3.5 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-bold text-xs">
+          Booking Slip Generated! Ref ID: ${refId}
+        </div>
+        <div class="space-y-1 text-xs pt-1">
+          <div><strong>Sender:</strong> ${sender} (${phone})</div>
+          <div><strong>Pickup:</strong> ${pickup}</div>
+          <div><strong>Destination:</strong> ${receiver} — ${dest}</div>
+          <div><strong>Service:</strong> ${mode} (${weight} kg, ${type})</div>
+        </div>
+      `;
+
+      const waUrl = `https://wa.me/918290514063?text=${encodeURIComponent(summaryText)}`;
+      const mailUrl = `mailto:${siteConfig.email}?subject=${encodeURIComponent("Shipment Booking " + refId)}&body=${encodeURIComponent(summaryText)}`;
+
+      document.getElementById("booking-whatsapp-link").href = waUrl;
+      document.getElementById("booking-email-link").href = mailUrl;
+      document.getElementById("booking-action-buttons").classList.remove("hidden");
+      showToast("Booking Reference " + refId + " generated!");
+    }
+
+    // ==================== 24x7 HELPDESK, AWB TRACKER & TICKET SYSTEM ====================
+    function toggleFloatingHelpdesk() {
+      document.getElementById("floating-helpdesk-popover").classList.toggle("hidden");
+    }
+
+    function quickFillAWB(code) {
+      document.getElementById("helpdesk-awb-input").value = code;
+      trackShipmentAWB();
+    }
+
+    function trackShipmentAWB() {
+      const raw = document.getElementById("helpdesk-awb-input").value.trim().toUpperCase();
+      const box = document.getElementById("awb-tracking-result");
+      if (!raw) {
+        showToast("Please enter an AWB or Booking ID.");
+        return;
+      }
+      box.classList.remove("hidden");
+
+      const data = SAMPLE_AWBS[raw] || {
+        awb: raw,
+        carrier: "SmartAlix Multi-Carrier Network",
+        origin: "Aklingpura Hub, Udaipur (313001)",
+        destination: "Destination Hub (India / Global)",
+        status: "Shipment Manifested & In Transit",
+        eta: "On Schedule — Contact 8290514063 for live rider info",
+        steps: [
+          { time: "Recorded", title: "Order Registered at Udaipur Desk", loc: "MDR 11, Aklingpura, Udaipur", done: true },
+          { time: "Active", title: "In Transit via Partner Hub", loc: "National Logistics Network", done: true },
+          { time: "Upcoming", title: "Out for Delivery", loc: "Destination Pincode", done: false }
+        ]
+      };
+
+      box.innerHTML = `
+        <div class="flex items-center justify-between bg-sarvexaBlue-50 p-3 rounded-xl border border-sarvexaBlue-100">
+          <div>
+            <div class="text-[11px] font-bold text-slate-500">AWB: <span class="text-sarvexaBlue-900">${data.awb}</span></div>
+            <div class="text-xs font-extrabold text-sarvexaBlue-800">${data.carrier}</div>
+          </div>
+          <span class="text-[11px] font-bold bg-emerald-600 text-white px-2.5 py-1 rounded-full">${data.status}</span>
+        </div>
+        <div class="text-[11px] text-slate-600 flex justify-between">
+          <span><strong>From:</strong> ${data.origin}</span>
+          <span><strong>ETA:</strong> ${data.eta}</span>
+        </div>
+        <div class="space-y-2 pl-2 border-l-2 border-sarvexaOrange-500">
+          ${data.steps.map(st => `
+            <div class="text-xs">
+              <div class="font-bold ${st.done ? 'text-sarvexaBlue-900' : 'text-slate-400'}">${st.title}</div>
+              <div class="text-[11px] text-slate-500">${st.loc} &bull; ${st.time}</div>
+            </div>
+          `).join("")}
+        </div>
+      `;
+    }
+
+    function toggleFaq(idx) {
+      const body = document.getElementById(`faq-body-${idx}`);
+      const icon = document.getElementById(`faq-icon-${idx}`);
+      body.classList.toggle("hidden");
+      icon.classList.toggle("rotate-180");
+    }
+
+    function submitSupportTicket(e) {
+      e.preventDefault();
+      const name = document.getElementById("ticket-name").value.trim();
+      const phone = document.getElementById("ticket-phone").value.trim();
+      const awb = document.getElementById("ticket-awb").value.trim().toUpperCase() || "N/A";
+      const category = document.getElementById("ticket-category").value;
+      const message = document.getElementById("ticket-message").value.trim();
+      const ticketId = "SRVX-" + Math.floor(1000 + Math.random() * 9000);
+
+      const newTicket = { id: ticketId, name, phone, awb, category, message, status: "Open" };
+      helpdeskTickets.unshift(newTicket);
+      localStorage.setItem("sarvexa_tickets_v2", JSON.stringify(helpdeskTickets));
+
+      const alertBox = document.getElementById("ticket-created-alert");
+      document.getElementById("created-ticket-badge").textContent = "#" + ticketId;
+      document.getElementById("created-ticket-desc").textContent = `Hi ${name}, your ${category} ticket (#${ticketId}) has been logged.`;
+
+      const ticketMsg = `Helpdesk Ticket #${ticketId}\nName: ${name} (${phone})\nAWB: ${awb}\nCategory: ${category}\nIssue: ${message}`;
+      document.getElementById("ticket-wa-escalate").href = `https://wa.me/918290514063?text=${encodeURIComponent(ticketMsg)}`;
+      document.getElementById("ticket-email-escalate").href = `mailto:${siteConfig.email}?subject=${encodeURIComponent("Support Ticket #" + ticketId)}&body=${encodeURIComponent(ticketMsg)}`;
+
+      alertBox.classList.remove("hidden");
+      e.target.reset();
+      renderHelpdeskTickets();
+      showToast("Support Ticket #" + ticketId + " created!");
+    }
+
+    function toggleTicketStatus(ticketId) {
+      if (!isAdminUnlocked) return;
+      const t = helpdeskTickets.find(item => item.id === ticketId);
+      if (t) {
+        t.status = t.status === "Resolved" ? "In Progress" : "Resolved";
+        localStorage.setItem("sarvexa_tickets_v2", JSON.stringify(helpdeskTickets));
+        renderHelpdeskTickets();
+        showToast(`Ticket #${ticketId} marked as ${t.status}`);
+      }
+    }
+
+    function renderHelpdeskTickets() {
+      const tbody = document.getElementById("helpdesk-tickets-tbody");
+      tbody.innerHTML = helpdeskTickets.map(t => {
+        const badgeColor = t.status === "Resolved"
+          ? "bg-emerald-100 text-emerald-800"
+          : (t.status === "In Progress" ? "bg-amber-100 text-amber-800" : "bg-blue-100 text-blue-800");
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="p-3 font-extrabold text-sarvexaBlue-900">#${t.id}</td>
+            <td class="p-3">
+              <div class="font-semibold text-slate-800">${t.name}</div>
+              <div class="text-[11px] text-slate-500">${t.phone}</div>
+            </td>
+            <td class="p-3 font-mono text-xs">${t.awb}</td>
+            <td class="p-3"><span class="text-xs font-semibold bg-slate-100 px-2.5 py-1 rounded-lg">${t.category}</span></td>
+            <td class="p-3 text-xs text-slate-600 max-w-xs">${t.message}</td>
+            <td class="p-3">
+              <div class="flex items-center gap-2">
+                <span class="text-[11px] font-bold px-2.5 py-1 rounded-full ${badgeColor}">${t.status}</span>
+                ${isAdminUnlocked ? `
+                  <button onclick="toggleTicketStatus('${t.id}')" class="text-[11px] underline font-bold text-sarvexaBlue-700 hover:text-sarvexaOrange-600">
+                    Toggle
+                  </button>
+                ` : ''}
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    // ==================== SITE CUSTOMIZER (TEXT, BACKGROUND PHOTO & LOGO) ====================
+    function openCustomizerDrawer() {
+      document.getElementById("edit-hero-title").value = siteConfig.heroTitle;
+      document.getElementById("edit-hero-subtitle").value = siteConfig.heroSubtitle;
+      document.getElementById("edit-stat-1").value = siteConfig.stat1 || "96";
+      document.getElementById("edit-stat-2").value = siteConfig.stat2 || "98";
+      document.getElementById("edit-stat-3").value = siteConfig.stat3 || "19";
+      document.getElementById("edit-stat-4").value = siteConfig.stat4 || "500";
+      document.getElementById("edit-why-title").value = siteConfig.whyTitle || DEFAULT_SITE_CONFIG.whyTitle;
+      document.getElementById("edit-why-subtitle").value = siteConfig.whySubtitle || DEFAULT_SITE_CONFIG.whySubtitle;
+      document.getElementById("edit-about-body").value = siteConfig.aboutBody;
+      document.getElementById("edit-contact-phone").value = siteConfig.phone;
+      document.getElementById("edit-contact-email").value = siteConfig.email;
+      document.getElementById("edit-contact-address").value = siteConfig.address;
+      document.getElementById("custom-bg-url").value = siteConfig.bgUrl === DEFAULT_BG_URL ? "" : siteConfig.bgUrl;
+      document.getElementById("customizer-modal").classList.remove("hidden");
+    }
+
+    function closeCustomizerDrawer() {
+      document.getElementById("customizer-modal").classList.add("hidden");
+    }
+
+    function handleLogoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        siteConfig.customLogoDataUrl = ev.target.result;
+        applySiteConfig();
+        localStorage.setItem("sarvexa_site_config_v2", JSON.stringify(siteConfig));
+        showToast("Website Logo Updated!");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetDefaultLogo() {
+      siteConfig.customLogoDataUrl = "";
+      applySiteConfig();
+      localStorage.setItem("sarvexa_site_config_v2", JSON.stringify(siteConfig));
+      showToast("Original Sarvexa Logo Restored!");
+    }
+
+    function handleBgUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        siteConfig.bgUrl = ev.target.result;
+        applySiteConfig();
+        localStorage.setItem("sarvexa_site_config_v2", JSON.stringify(siteConfig));
+        showToast("Background Photo Updated!");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function applyPresetBg(url) {
+      siteConfig.bgUrl = url;
+      document.getElementById("custom-bg-url").value = url;
+      applySiteConfig();
+      localStorage.setItem("sarvexa_site_config_v2", JSON.stringify(siteConfig));
+      showToast("Preset background applied!");
+    }
+
+    function resetDefaultBg() {
+      siteConfig.bgUrl = DEFAULT_BG_URL;
+      document.getElementById("custom-bg-url").value = "";
+      applySiteConfig();
+      localStorage.setItem("sarvexa_site_config_v2", JSON.stringify(siteConfig));
+      showToast("Default background restored!");
+    }
+
+    function saveSiteCustomizations() {
+      siteConfig.heroTitle = document.getElementById("edit-hero-title").value.trim() || siteConfig.heroTitle;
+      siteConfig.heroSubtitle = document.getElementById("edit-hero-subtitle").value.trim() || siteConfig.heroSubtitle;
+      siteConfig.stat1 = document.getElementById("edit-stat-1").value.trim() || siteConfig.stat1;
+      siteConfig.stat2 = document.getElementById("edit-stat-2").value.trim() || siteConfig.stat2;
+      siteConfig.stat3 = document.getElementById("edit-stat-3").value.trim() || siteConfig.stat3;
+      siteConfig.stat4 = document.getElementById("edit-stat-4").value.trim() || siteConfig.stat4;
+      siteConfig.whyTitle = document.getElementById("edit-why-title").value.trim() || siteConfig.whyTitle;
+      siteConfig.whySubtitle = document.getElementById("edit-why-subtitle").value.trim() || siteConfig.whySubtitle;
+      siteConfig.aboutBody = document.getElementById("edit-about-body").value.trim() || siteConfig.aboutBody;
+      siteConfig.phone = document.getElementById("edit-contact-phone").value.trim() || siteConfig.phone;
+      siteConfig.email = document.getElementById("edit-contact-email").value.trim() || siteConfig.email;
+      siteConfig.address = document.getElementById("edit-contact-address").value.trim() || siteConfig.address;
+
+      const customUrl = document.getElementById("custom-bg-url").value.trim();
+      if (customUrl) siteConfig.bgUrl = customUrl;
+
+      localStorage.setItem("sarvexa_site_config_v2", JSON.stringify(siteConfig));
+      applySiteConfig();
+      closeCustomizerDrawer();
+      showToast("All Website Texts, Stats & Photos Saved!");
+    }
+
+    function resetAllSiteData() {
+      localStorage.removeItem("sarvexa_site_config_v2");
+      localStorage.removeItem("sarvexa_services_v2");
+      localStorage.removeItem("sarvexa_reviews_v2");
+      localStorage.removeItem("sarvexa_rates_v2");
+      localStorage.removeItem("sarvexa_tickets_v2");
+      siteConfig = { ...DEFAULT_SITE_CONFIG };
+      servicesList = [...DEFAULT_SERVICES];
+      reviewsList = [...DEFAULT_REVIEWS];
+      shippingRates = JSON.parse(JSON.stringify(DEFAULT_RATES));
+      helpdeskTickets = [...DEFAULT_TICKETS];
+      applySiteConfig();
+      renderServices();
+      renderReviews();
+      renderRateEditor();
+      calculateShippingRate();
+      renderHelpdeskTickets();
+      closeCustomizerDrawer();
+      showToast("Website reset to factory default.");
+    }
+
+    function applySiteConfig() {
+      document.getElementById("site-hero-title").textContent = siteConfig.heroTitle;
+      document.getElementById("site-hero-subtitle").textContent = siteConfig.heroSubtitle;
+      document.getElementById("stat-1-val").textContent = siteConfig.stat1 || "96";
+      document.getElementById("stat-2-val").textContent = siteConfig.stat2 || "98";
+      document.getElementById("stat-3-val").textContent = siteConfig.stat3 || "19";
+      document.getElementById("stat-4-val").textContent = siteConfig.stat4 || "500";
+      document.getElementById("site-why-title").textContent = siteConfig.whyTitle || DEFAULT_SITE_CONFIG.whyTitle;
+      document.getElementById("site-why-subtitle").textContent = siteConfig.whySubtitle || DEFAULT_SITE_CONFIG.whySubtitle;
+      document.getElementById("site-about-body").textContent = siteConfig.aboutBody;
+      document.getElementById("topbar-phone").textContent = siteConfig.phone;
+      document.getElementById("topbar-email").textContent = siteConfig.email;
+      document.getElementById("about-phone-text").textContent = siteConfig.phone;
+      document.getElementById("about-email-text").textContent = siteConfig.email;
+      document.getElementById("home-card-address").textContent = siteConfig.address;
+      document.getElementById("about-address-text").textContent = siteConfig.address;
+      document.getElementById("footer-address-text").textContent = siteConfig.address;
+
+      // Apply Hero Background Photo
+      const heroBg = document.getElementById("hero-bg-container");
+      heroBg.style.backgroundImage = `linear-gradient(105deg, rgba(5, 28, 51, 0.93) 0%, rgba(11, 56, 102, 0.86) 55%, rgba(243, 112, 33, 0.35) 100%), url('${siteConfig.bgUrl}')`;
+
+      // Apply Logo (Default Reference SVG or Custom Uploaded Image)
+      const svgLogo = document.getElementById("default-sarvexa-logo");
+      const customImg = document.getElementById("custom-uploaded-logo");
+      const footerImg = document.getElementById("footer-logo-img");
+
+      if (siteConfig.customLogoDataUrl) {
+        svgLogo.classList.add("hidden");
+        customImg.src = siteConfig.customLogoDataUrl;
+        customImg.classList.remove("hidden");
+        footerImg.src = siteConfig.customLogoDataUrl;
+      } else {
+        svgLogo.classList.remove("hidden");
+        customImg.classList.add("hidden");
+        const svgData = new XMLSerializer().serializeToString(svgLogo);
+        footerImg.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgData);
+      }
+    }
+
+    function showToast(msg) {
+      const banner = document.getElementById("toast-banner");
+      document.getElementById("toast-message").textContent = msg;
+      banner.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => banner.classList.add("hidden"), 3200);
+    }
+
+    // ==================== INITIALIZATION ====================
+    window.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+      applySiteConfig();
+      renderServices();
+      renderReviews();
+      renderRateEditor();
+      calculateShippingRate();
+      renderHelpdeskTickets();
+      navigateTo("home");
+    });
+  </script>
+</body>
+</html>
